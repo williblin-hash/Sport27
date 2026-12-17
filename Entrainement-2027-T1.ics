@@ -1,0 +1,1282 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Plan 2027//FR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Entraînement 2027
+BEGIN:VTIMEZONE
+TZID:Europe/Paris
+BEGIN:DAYLIGHT
+TZOFFSETFROM:+0100
+TZOFFSETTO:+0200
+TZNAME:CEST
+DTSTART:19700329T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:+0200
+TZOFFSETTO:+0100
+TZNAME:CET
+DTSTART:19701025T030000
+RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:plan2027-t1-20270104-0@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270104T193000
+DTEND;TZID=Europe/Paris:20270104T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 1\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270105-1@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270105T123000
+DTEND;TZID=Europe/Paris:20270105T131500
+SUMMARY:🏃 Côtes tapis — 6 × 2' à 8 % · S1
+DESCRIPTION:T1 · Semaine 1\n\n• 10' footing plat très facile\n• 6 × 
+ 2' à 8 % d'inclinaison\, course lente (ou marche rapide si le souffle mon
+ te trop)\n• Récup 2' à plat en marchant\n• 5' retour au calme\n• I
+ ntensité contrôlée : tu sors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis — 6 × 2' à 8 % · S1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270106-2@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270106T123000
+DTEND;TZID=Europe/Paris:20270106T131500
+SUMMARY:💪 Full body — tractions +10 kg · S1
+DESCRIPTION:T1 · Semaine 1\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 5 reps à +10 kg — r
+ epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
+ oudes collés au corps) : 15 / 12 reps — repos 1'\n• 3. Squats : 3 × 
+ 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\, 3 × 2' (re
+ pos 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 r
+ otations sous une corde tendue en fléchissant les genoux\, rounds suivant
+ s shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' + plan
+ che latérale 30'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +10 kg · S1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270107-3@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270107T203000
+DTEND;TZID=Europe/Paris:20270107T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 1\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270108-4@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270108T123000
+DTEND;TZID=Europe/Paris:20270108T130000
+SUMMARY:🏃 Footing facile 30' · S1
+DESCRIPTION:T1 · Semaine 1\n\n• Allure conversation\, terrain plat.\n•
+  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 30' · S1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270109-5@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270109T120000
+DTEND;TZID=Europe/Paris:20270109T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 1\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270110-6@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270110T100000
+DTEND;TZID=Europe/Paris:20270110T110000
+SUMMARY:🏃 Sortie longue 8 km · S1
+DESCRIPTION:T1 · Semaine 1\n\n• 8 km en endurance fondamentale (~6:45-7:
+ 15/km). Tu dois pouvoir parler en phrases complètes.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 8 km · S1
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270111-7@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270111T193000
+DTEND;TZID=Europe/Paris:20270111T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 2\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270112-8@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270112T123000
+DTEND;TZID=Europe/Paris:20270112T131500
+SUMMARY:🏃 Côtes tapis — 7 × 2' à 8 % · S2
+DESCRIPTION:T1 · Semaine 2\n\n• 10' footing plat\n• 7 × 2' à 8 %\, r
+ écup 2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu 
+ sors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis — 7 × 2' à 8 % · S2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270113-9@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270113T123000
+DTEND;TZID=Europe/Paris:20270113T131500
+SUMMARY:💪 Full body — tractions +10 kg · S2
+DESCRIPTION:T1 · Semaine 2\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 5 reps à +10 kg — r
+ epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
+ oudes collés au corps) : 15 / 12 reps — repos 1'\n• 3. Squats : 3 × 
+ 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\, 3 × 2' (re
+ pos 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 r
+ otations sous une corde tendue en fléchissant les genoux\, rounds suivant
+ s shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' + plan
+ che latérale 30'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +10 kg · S2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270114-10@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270114T203000
+DTEND;TZID=Europe/Paris:20270114T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 2\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270115-11@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270115T123000
+DTEND;TZID=Europe/Paris:20270115T130500
+SUMMARY:🏃 Footing facile 35' · S2
+DESCRIPTION:T1 · Semaine 2\n\n• Allure conversation\, terrain plat.\n•
+  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 35' · S2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270116-12@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270116T120000
+DTEND;TZID=Europe/Paris:20270116T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 2\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270117-13@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270117T100000
+DTEND;TZID=Europe/Paris:20270117T110500
+SUMMARY:🏃 Sortie longue 9 km · S2
+DESCRIPTION:T1 · Semaine 2\n\n• 9 km en endurance fondamentale. Allure c
+ onversation.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 9 km · S2
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270118-14@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270118T193000
+DTEND;TZID=Europe/Paris:20270118T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 3\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270119-15@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270119T123000
+DTEND;TZID=Europe/Paris:20270119T132000
+SUMMARY:🏃 Côtes tapis — 8 × 2' à 10 % · S3
+DESCRIPTION:T1 · Semaine 3\n\n• 10' footing plat\n• 8 × 2' à 10 %\, 
+ récup 2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu
+  sors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis — 8 × 2' à 10 % · S3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270120-16@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270120T123000
+DTEND;TZID=Europe/Paris:20270120T131500
+SUMMARY:💪 Full body — tractions +12\,5 kg · S3
+DESCRIPTION:T1 · Semaine 3\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 5 reps à +12\,5 kg 
+ — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serré
+ es (coudes collés au corps) : 16 / 13 reps — repos 1'\n• 3. Squats : 
+ 3 × 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\, 3 × 2
+ ' (repos 30'') : round 1 esquives latérales gauche/droite + remise\, roun
+ d 2 rotations sous une corde tendue en fléchissant les genoux\, rounds su
+ ivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' +
+  planche latérale 30'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +12\,5 kg · S3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270121-17@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270121T203000
+DTEND;TZID=Europe/Paris:20270121T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 3\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270122-18@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270122T123000
+DTEND;TZID=Europe/Paris:20270122T130500
+SUMMARY:🏃 Footing facile 35' · S3
+DESCRIPTION:T1 · Semaine 3\n\n• Allure conversation\, terrain plat.\n•
+  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 35' · S3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270123-19@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270123T120000
+DTEND;TZID=Europe/Paris:20270123T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 3\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270124-20@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270124T100000
+DTEND;TZID=Europe/Paris:20270124T111500
+SUMMARY:🏃 Sortie longue 10 km · S3
+DESCRIPTION:T1 · Semaine 3\n\n• 10 km en endurance fondamentale. Boucle 
+ plate et tranquille.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 10 km · S3
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270125-21@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270125T193000
+DTEND;TZID=Europe/Paris:20270125T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
+ nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
+ ger\, tu gardes du jus.\n• Le matin : pesée à jeun\, note-la dans la p
+ age.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270126-22@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270126T123000
+DTEND;TZID=Europe/Paris:20270126T130500
+SUMMARY:🏃 Côtes tapis allégé — 5 × 2' à 8 % · S4
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• 10' footing\n• 5 × 2' à 
+ 8 %\, récup 2'\n• 5' retour au calme\n• Intensité contrôlée : tu s
+ ors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis allégé — 5 × 2' à 8 % · S4
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270127-23@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270127T123000
+DTEND;TZID=Europe/Paris:20270127T131500
+SUMMARY:💪 Full body — tractions +5 kg · S4
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Échauffement 6' : jumping j
+ acks\, rotations épaules et hanches\, 5 tractions et 10 pompes faciles\n
+ • 1. Tractions 4 séries en alternant pronation / supination\, 5 reps à
+  +5 kg — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés /
+  serrées (coudes collés au corps) : 12 / 10 reps — repos 1'\n• 3. Sq
+ uats : 2 × 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\,
+  2 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise
+ \, round 2 rotations sous une corde tendue en fléchissant les genoux\, ro
+ unds suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche
+  45'' + planche latérale 30'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +5 kg · S4
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270128-24@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270128T203000
+DTEND;TZID=Europe/Paris:20270128T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
+ nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
+ ger\, tu gardes du jus.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270130-25@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270130T120000
+DTEND;TZID=Europe/Paris:20270130T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
+ nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
+ ger\, tu gardes du jus.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270131-26@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270131T100000
+DTEND;TZID=Europe/Paris:20270131T110000
+SUMMARY:🏃 Sortie longue 8 km (semaine allégée) · S4
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• 8 km très facile. On récup
+ ère.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 8 km (semaine allégée) · S4
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270201-27@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270201T193000
+DTEND;TZID=Europe/Paris:20270201T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 5\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270202-28@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270202T123000
+DTEND;TZID=Europe/Paris:20270202T132000
+SUMMARY:🏃 Côtes tapis — 5 × 4' à 8 % · S5
+DESCRIPTION:T1 · Semaine 5\n\n• 10' footing\n• 5 × 4' à 8 %\, récup
+  2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu sors 
+ de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis — 5 × 4' à 8 % · S5
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270203-29@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270203T123000
+DTEND;TZID=Europe/Paris:20270203T131500
+SUMMARY:💪 Full body — tractions +12\,5 kg · S5
+DESCRIPTION:T1 · Semaine 5\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 5 reps à +12\,5 kg 
+ — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serré
+ es (coudes collés au corps) : 18 / 15 reps — repos 1'\n• 3. Squats : 
+ 3 × 15 tempo (3'' de descente) — repos 1'\n• 4. Esquives et jambes\, 
+ 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remis
+ e\, round 2 rotations sous une corde tendue en fléchissant les genoux\, r
+ ounds suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planch
+ e 50'' + planche latérale 35'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +12\,5 kg · S5
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270204-30@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270204T203000
+DTEND;TZID=Europe/Paris:20270204T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 5\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270205-31@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270205T123000
+DTEND;TZID=Europe/Paris:20270205T131000
+SUMMARY:🏃 Footing facile 40' · S5
+DESCRIPTION:T1 · Semaine 5\n\n• Allure conversation\, terrain plat.\n•
+  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 40' · S5
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270206-32@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270206T120000
+DTEND;TZID=Europe/Paris:20270206T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 5\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270207-33@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270207T100000
+DTEND;TZID=Europe/Paris:20270207T112000
+SUMMARY:🏃 Sortie longue 11 km · S5
+DESCRIPTION:T1 · Semaine 5\n\n• 11 km en endurance fondamentale.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 11 km · S5
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270208-34@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270208T193000
+DTEND;TZID=Europe/Paris:20270208T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 6\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270209-35@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270209T123000
+DTEND;TZID=Europe/Paris:20270209T132500
+SUMMARY:🏃 Côtes tapis — 6 × 4' à 10 % · S6
+DESCRIPTION:T1 · Semaine 6\n\n• 10' footing\n• 6 × 4' à 10 %\, récu
+ p 2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu sors
+  de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis — 6 × 4' à 10 % · S6
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270210-36@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270210T123000
+DTEND;TZID=Europe/Paris:20270210T131500
+SUMMARY:💪 Full body — tractions +15 kg · S6
+DESCRIPTION:T1 · Semaine 6\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 5 reps à +15 kg — r
+ epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
+ oudes collés au corps) : 18 / 15 reps — repos 1'\n• 3. Squats : 3 × 
+ 15 tempo (3'' de descente) — repos 1'\n• 4. Esquives et jambes\, 3 × 
+ 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise\, r
+ ound 2 rotations sous une corde tendue en fléchissant les genoux\, rounds
+  suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche 50'
+ ' + planche latérale 35'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +15 kg · S6
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270211-37@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270211T203000
+DTEND;TZID=Europe/Paris:20270211T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 6\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270212-38@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270212T123000
+DTEND;TZID=Europe/Paris:20270212T131000
+SUMMARY:🏃 Footing facile 40' · S6
+DESCRIPTION:T1 · Semaine 6\n\n• Allure conversation\, terrain plat.\n•
+  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 40' · S6
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270213-39@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270213T120000
+DTEND;TZID=Europe/Paris:20270213T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 6\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270214-40@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270214T100000
+DTEND;TZID=Europe/Paris:20270214T112500
+SUMMARY:🏃 Sortie longue 12 km · S6
+DESCRIPTION:T1 · Semaine 6\n\n• 12 km en endurance fondamentale. Emporte
+  de l'eau.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 12 km · S6
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270215-41@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270215T193000
+DTEND;TZID=Europe/Paris:20270215T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 7\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270216-42@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270216T123000
+DTEND;TZID=Europe/Paris:20270216T132500
+SUMMARY:🏃 Côtes tapis — 3 × 8' à 10 % · S7
+DESCRIPTION:T1 · Semaine 7\n\n• 10' footing\n• 3 × 8' à 10 % (course
+  lente / marche rapide active)\, récup 3' à plat\n• 5' retour au calme
+ \n• Intensité contrôlée : tu sors de la boxe d'hier\, pas de surrégi
+ me.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis — 3 × 8' à 10 % · S7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270217-43@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270217T123000
+DTEND;TZID=Europe/Paris:20270217T131500
+SUMMARY:💪 Full body — tractions +15 kg · S7
+DESCRIPTION:T1 · Semaine 7\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 5 reps à +15 kg — r
+ epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
+ oudes collés au corps) : 20 / 16 reps — repos 1'\n• 3. Squats : 3 × 
+ 15 tempo (3'' de descente) — repos 1'\n• 4. Esquives et jambes\, 3 × 
+ 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise\, r
+ ound 2 rotations sous une corde tendue en fléchissant les genoux\, rounds
+  suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche 50'
+ ' + planche latérale 35'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +15 kg · S7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270218-44@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270218T203000
+DTEND;TZID=Europe/Paris:20270218T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 7\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270219-45@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270219T123000
+DTEND;TZID=Europe/Paris:20270219T131000
+SUMMARY:🏃 Footing facile 40' · S7
+DESCRIPTION:T1 · Semaine 7\n\n• Allure conversation\, terrain plat.\n•
+  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 40' · S7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270220-46@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270220T120000
+DTEND;TZID=Europe/Paris:20270220T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 7\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270221-47@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270221T100000
+DTEND;TZID=Europe/Paris:20270221T113500
+SUMMARY:🏃 Sortie longue 13 km · S7
+DESCRIPTION:T1 · Semaine 7\n\n• 13 km en endurance fondamentale. Teste u
+ ne boisson / un gel à mi-parcours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 13 km · S7
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270222-48@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270222T193000
+DTEND;TZID=Europe/Paris:20270222T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
+ nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
+ ger\, tu gardes du jus.\n• Le matin : pesée à jeun\, note-la dans la p
+ age.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270223-49@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270223T123000
+DTEND;TZID=Europe/Paris:20270223T131000
+SUMMARY:🏃 Côtes tapis allégé — 4 × 4' à 8 % · S8
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• 10' footing\n• 4 × 4' à 
+ 8 %\, récup 2'\n• 5' retour au calme\n• Intensité contrôlée : tu s
+ ors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Côtes tapis allégé — 4 × 4' à 8 % · S8
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270224-50@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270224T123000
+DTEND;TZID=Europe/Paris:20270224T131500
+SUMMARY:💪 Full body — tractions +5 kg · S8
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Échauffement 6' : jumping j
+ acks\, rotations épaules et hanches\, 5 tractions et 10 pompes faciles\n
+ • 1. Tractions 4 séries en alternant pronation / supination\, 5 reps à
+  +5 kg — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés /
+  serrées (coudes collés au corps) : 12 / 10 reps — repos 1'\n• 3. Sq
+ uats : 2 × 15 tempo — repos 1'\n• 4. Esquives et jambes\, 2 × 2' (re
+ pos 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 r
+ otations sous une corde tendue en fléchissant les genoux\, rounds suivant
+ s shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' + plan
+ che latérale 30'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +5 kg · S8
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270225-51@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270225T203000
+DTEND;TZID=Europe/Paris:20270225T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
+ nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
+ ger\, tu gardes du jus.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270227-52@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270227T120000
+DTEND;TZID=Europe/Paris:20270227T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
+ nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
+ ger\, tu gardes du jus.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270228-53@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270228T100000
+DTEND;TZID=Europe/Paris:20270228T111000
+SUMMARY:🏃 Sortie longue 10 km (semaine allégée) · S8
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• 10 km très facile.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 10 km (semaine allégée) · S8
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270301-54@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270301T193000
+DTEND;TZID=Europe/Paris:20270301T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 9\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
+ s la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270302-55@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270302T123000
+DTEND;TZID=Europe/Paris:20270302T132500
+SUMMARY:🏃 Tempo — 3 × 8' allure semi · S9
+DESCRIPTION:T1 · Semaine 9\n\n• 15' footing\n• 3 × 8' à ~6:00/km (al
+ lure semi\, 'confortablement dur')\, récup 2' trot\n• 5' retour au calm
+ e\n• Intensité contrôlée : tu sors de la boxe d'hier\, pas de surrég
+ ime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Tempo — 3 × 8' allure semi · S9
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270303-56@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270303T123000
+DTEND;TZID=Europe/Paris:20270303T131500
+SUMMARY:💪 Full body — tractions +17\,5 kg · S9
+DESCRIPTION:T1 · Semaine 9\n\n• Échauffement 6' : jumping jacks\, rotat
+ ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
+ ons 6 séries en alternant pronation / supination\, 4 reps à +17\,5 kg 
+ — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serré
+ es (coudes collés au corps) : 20 / 18 reps — repos 1'\n• 3. Squats : 
+ 3 × 12 goblet squat (haltère contre la poitrine) — repos 1'\n• 4. Es
+ quives et jambes\, 4 × 2' (repos 30'') : round 1 esquives latérales gauc
+ he/droite + remise\, round 2 rotations sous une corde tendue en fléchissa
+ nt les genoux\, rounds suivants shadow libre avec esquives\n• 5. Gainage
+  3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +17\,5 kg · S9
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270304-57@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270304T203000
+DTEND;TZID=Europe/Paris:20270304T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 9\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270305-58@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270305T123000
+DTEND;TZID=Europe/Paris:20270305T131500
+SUMMARY:🏃 Footing facile 45' · S9
+DESCRIPTION:T1 · Semaine 9\n\n• Allure conversation\, terrain plat.\n•
+  Obligatoire à partir de S9 : c'est du volume utile pour le trail.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 45' · S9
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270306-59@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270306T120000
+DTEND;TZID=Europe/Paris:20270306T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 9\n\n• Cours complet (cardio\, technique\, spar
+ ring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270307-60@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270307T100000
+DTEND;TZID=Europe/Paris:20270307T114000
+SUMMARY:🏃 Sortie longue 14 km · S9
+DESCRIPTION:T1 · Semaine 9\n\n• 14 km en endurance fondamentale. Finis l
+ es 2 derniers km un peu plus vite si tu te sens bien.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 14 km · S9
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270308-61@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270308T193000
+DTEND;TZID=Europe/Paris:20270308T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 10\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la da
+ ns la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270309-62@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270309T123000
+DTEND;TZID=Europe/Paris:20270309T132500
+SUMMARY:🏃 Montée continue — 30' à 12 % · S10
+DESCRIPTION:T1 · Semaine 10\n\n• 10' footing plat\n• 30' marche rapide
+  / course lente à 12 % sans t'arrêter (≈ 300 m D+)\n• 10' footing pl
+ at facile\n• Intensité contrôlée : tu sors de la boxe d'hier\, pas de
+  surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Montée continue — 30' à 12 % · S10
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270310-63@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270310T123000
+DTEND;TZID=Europe/Paris:20270310T131500
+SUMMARY:💪 Full body — tractions +20 kg · S10
+DESCRIPTION:T1 · Semaine 10\n\n• Échauffement 6' : jumping jacks\, rota
+ tions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tract
+ ions 6 séries en alternant pronation / supination\, 4 reps à +20 kg — 
+ repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (
+ coudes collés au corps) : 22 / 18 reps — repos 1'\n• 3. Squats : 3 ×
+  12 goblet squat — repos 1'\n• 4. Esquives et jambes\, 4 × 2' (repos 
+ 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 rotat
+ ions sous une corde tendue en fléchissant les genoux\, rounds suivants sh
+ adow libre avec esquives\n• 5. Gainage 3 tours : planche 60'' + planche 
+ latérale 40'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +20 kg · S10
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270311-64@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270311T203000
+DTEND;TZID=Europe/Paris:20270311T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 10\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270312-65@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270312T123000
+DTEND;TZID=Europe/Paris:20270312T131500
+SUMMARY:🏃 Footing facile 45' · S10
+DESCRIPTION:T1 · Semaine 10\n\n• Allure conversation\, terrain plat.\n
+ • Obligatoire à partir de S9 : c'est du volume utile pour le trail.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 45' · S10
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270313-66@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270313T120000
+DTEND;TZID=Europe/Paris:20270313T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 10\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270314-67@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270314T100000
+DTEND;TZID=Europe/Paris:20270314T115000
+SUMMARY:🏃 Sortie longue 15 km · S10
+DESCRIPTION:T1 · Semaine 10\n\n• 15 km en endurance fondamentale. C'est 
+ la plus longue du trimestre.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 15 km · S10
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270315-68@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270315T193000
+DTEND;TZID=Europe/Paris:20270315T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 11\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la da
+ ns la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270316-69@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270316T123000
+DTEND;TZID=Europe/Paris:20270316T132000
+SUMMARY:🏃 Tempo — 2 × 12' allure semi · S11
+DESCRIPTION:T1 · Semaine 11\n\n• 15' footing\n• 2 × 12' à ~6:00/km\,
+  récup 3' trot\n• 5' retour au calme\n• Intensité contrôlée : tu s
+ ors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Tempo — 2 × 12' allure semi · S11
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270317-70@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270317T123000
+DTEND;TZID=Europe/Paris:20270317T131500
+SUMMARY:💪 Full body — tractions +20 kg · S11
+DESCRIPTION:T1 · Semaine 11\n\n• Échauffement 6' : jumping jacks\, rota
+ tions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tract
+ ions 6 séries en alternant pronation / supination\, 4 reps à +20 kg — 
+ repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (
+ coudes collés au corps) : 22 / 20 reps — repos 1'\n• 3. Squats : 3 ×
+  12 goblet squat — repos 1'\n• 4. Esquives et jambes\, 4 × 2' (repos 
+ 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 rotat
+ ions sous une corde tendue en fléchissant les genoux\, rounds suivants sh
+ adow libre avec esquives\n• 5. Gainage 3 tours : planche 60'' + planche 
+ latérale 40'' par côté — repos 30''
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:💪 Full body — tractions +20 kg · S11
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270318-71@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270318T203000
+DTEND;TZID=Europe/Paris:20270318T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 11\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270319-72@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270319T123000
+DTEND;TZID=Europe/Paris:20270319T131000
+SUMMARY:🏃 Footing facile 40' · S11
+DESCRIPTION:T1 · Semaine 11\n\n• Allure conversation\, terrain plat.\n
+ • Obligatoire à partir de S9 : c'est du volume utile pour le trail.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing facile 40' · S11
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270320-73@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270320T120000
+DTEND;TZID=Europe/Paris:20270320T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 11\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270321-74@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270321T100000
+DTEND;TZID=Europe/Paris:20270321T114000
+SUMMARY:🏃 Sortie longue 12 km + 15' tapis 12 % · S11
+DESCRIPTION:T1 · Semaine 11\n\n• 12 km facile\, puis 15' de marche rapid
+ e à 12 % sur tapis (si tu passes à la salle). Sinon 13 km.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Sortie longue 12 km + 15' tapis 12 % · S11
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270322-75@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270322T193000
+DTEND;TZID=Europe/Paris:20270322T210000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 12\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la da
+ ns la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270323-76@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270323T123000
+DTEND;TZID=Europe/Paris:20270323T130500
+SUMMARY:🏃 Footing + 4 accélérations · S12
+DESCRIPTION:T1 · Semaine 12\n\n• 30' footing facile\n• 4 × 20'' accé
+ lérations progressives\, récup 1'\n• Rien de plus : test dimanche\n•
+  Intensité contrôlée : tu sors de la boxe d'hier\, pas de surrégime.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🏃 Footing + 4 accélérations · S12
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270324-77@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270324T123000
+DTEND;TZID=Europe/Paris:20270324T131500
+SUMMARY:🎯 TEST force fin T1 · S12
+DESCRIPTION:T1 · Semaine 12\n\n• Échauffement complet 10' + 2 séries d
+ e 3 tractions faciles\n• 1. Max tractions pronation strictes au poids du
+  corps — objectif ≥ 12\n• Repos 5'\n• 2. Max tractions pronation 
+ à +15 kg — objectif ≥ 5\n• Repos 5'\n• 3. Max pompes strictes d'a
+ ffilée — objectif ≥ 40\n• Note tout dans la page (section Tests)
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🎯 TEST force fin T1 · S12
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270325-78@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270325T203000
+DTEND;TZID=Europe/Paris:20270325T220000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 12\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270327-79@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270327T120000
+DTEND;TZID=Europe/Paris:20270327T133000
+SUMMARY:🥊 Boxe
+DESCRIPTION:T1 · Semaine 12\n\n• Cours complet (cardio\, technique\, spa
+ rring). Bois pendant le cours.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🥊 Boxe
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plan2027-t1-20270328-80@william
+DTSTAMP:20261217T150000Z
+DTSTART;TZID=Europe/Paris:20270328T100000
+DTEND;TZID=Europe/Paris:20270328T113000
+SUMMARY:🎯 TEST — 10 km chrono · S12
+DESCRIPTION:T1 · Semaine 12\n\n• Échauffement 15' + 3 accélérations. 
+ 10 km sur boucle plate\, à fond mais régulier. Objectif T1 : moins de 58
+ '00. Note ton temps dans la page.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT60M
+DESCRIPTION:🎯 TEST — 10 km chrono · S12
+END:VALARM
+END:VEVENT
+END:VCALENDAR
