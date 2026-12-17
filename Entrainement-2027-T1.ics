@@ -23,7 +23,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:plan2027-t1-20270104-0@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270104T193000
 DTEND;TZID=Europe/Paris:20270104T210000
 SUMMARY:🥊 Boxe
@@ -37,45 +37,62 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270105-1@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270105T123000
 DTEND;TZID=Europe/Paris:20270105T131500
-SUMMARY:🏃 Côtes tapis — 6 × 2' à 8 % · S1
-DESCRIPTION:T1 · Semaine 1\n\n• 10' footing plat très facile\n• 6 × 
- 2' à 8 % d'inclinaison\, course lente (ou marche rapide si le souffle mon
- te trop)\n• Récup 2' à plat en marchant\n• 5' retour au calme\n• I
- ntensité contrôlée : tu sors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis · 6 × 2' à 8 %
+DESCRIPTION:T1 · Semaine 1\nAllure : 7\,5 km/h à 8 %\n\n• Échauffement
+  10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/6 · 2' — 8
+  % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 2/6 · 2' 
+ — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 3/6 
+ · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte
+  4/6 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• 
+ Côte 5/6 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\
+ n• Côte 6/6 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 k
+ m/h)\n• Retour au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis — 6 × 2' à 8 % · S1
+DESCRIPTION:🏃 Côtes tapis · 6 × 2' à 8 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270106-2@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270106T123000
-DTEND;TZID=Europe/Paris:20270106T131500
-SUMMARY:💪 Full body — tractions +10 kg · S1
-DESCRIPTION:T1 · Semaine 1\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 5 reps à +10 kg — r
- epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
- oudes collés au corps) : 15 / 12 reps — repos 1'\n• 3. Squats : 3 × 
- 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\, 3 × 2' (re
- pos 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 r
- otations sous une corde tendue en fléchissant les genoux\, rounds suivant
- s shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' + plan
- che latérale 30'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270106T132000
+SUMMARY:💪 Full body · tractions +10 kg
+DESCRIPTION:T1 · Semaine 1\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 5 reps à +10 kg · repos 2'\n• Série 2 · supinatio
+ n — 5 reps à +10 kg · repos 2'\n• Série 3 · pronation — 5 reps 
+ à +10 kg · repos 2'\n• Série 4 · supination — 5 reps à +10 kg · 
+ repos 2'\n• Série 5 · pronation — 5 reps à +10 kg · repos 2'\n• 
+ Série 6 · supination — 5 reps à +10 kg · repos 2'\n• Série 1 · b
+ ras écartés — 15 reps · repos 1'\n• Série 2 · bras serrés — 12
+  reps · repos 1'\n• Série 3 · bras écartés — 15 reps · repos 1'\
+ n• Série 4 · bras serrés — 12 reps · repos 1'\n• Squats · séri
+ e 1 — 20 reps · poids du corps\n• Squats · série 2 — 20 reps · p
+ oids du corps\n• Squats · série 3 — 20 reps · poids du corps\n• E
+ squives latérales · 1'30 — Gauche\, droite\, genoux fléchis\, et une 
+ remise (2) après chaque esquive\n• Rotations sous la corde · 1'30 — 
+ Passer sous une corde tendue en pliant les jambes\, dos droit\n• Round 1
+  · 2' · 1 - 2 — direct avant\, direct arrière\n• Round 2 · 2' · 1
+  - 1 - 2 — direct avant\, direct avant\, direct arrière\n• Round 3 ·
+  2' · 1 - 2 - 3 — direct avant\, direct arrière\, crochet avant\n• T
+ our 1 — Planche 45'' + planche latérale 30'' par côté · repos 30''\n
+ • Tour 2 — Planche 45'' + planche latérale 30'' par côté · repos 3
+ 0''\n• Tour 3 — Planche 45'' + planche latérale 30'' par côté · re
+ pos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +10 kg · S1
+DESCRIPTION:💪 Full body · tractions +10 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270107-3@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270107T203000
 DTEND;TZID=Europe/Paris:20270107T220000
 SUMMARY:🥊 Boxe
@@ -89,21 +106,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270108-4@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270108T123000
 DTEND;TZID=Europe/Paris:20270108T130000
-SUMMARY:🏃 Footing facile 30' · S1
-DESCRIPTION:T1 · Semaine 1\n\n• Allure conversation\, terrain plat.\n•
-  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+SUMMARY:🏃 Footing facile 30'
+DESCRIPTION:T1 · Semaine 1\nAllure : 6:50–7:20 /km\n\n• Footing 30' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 30' · S1
+DESCRIPTION:🏃 Footing facile 30'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270109-5@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270109T120000
 DTEND;TZID=Europe/Paris:20270109T133000
 SUMMARY:🥊 Boxe
@@ -117,21 +134,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270110-6@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270110T100000
 DTEND;TZID=Europe/Paris:20270110T110000
-SUMMARY:🏃 Sortie longue 8 km · S1
-DESCRIPTION:T1 · Semaine 1\n\n• 8 km en endurance fondamentale (~6:45-7:
- 15/km). Tu dois pouvoir parler en phrases complètes.
+SUMMARY:🏃 Sortie longue 8 km
+DESCRIPTION:T1 · Semaine 1\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 8 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire toute
+ s les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 8 km · S1
+DESCRIPTION:🏃 Sortie longue 8 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270111-7@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270111T193000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:🥊 Boxe
@@ -145,44 +163,63 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270112-8@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270112T123000
 DTEND;TZID=Europe/Paris:20270112T131500
-SUMMARY:🏃 Côtes tapis — 7 × 2' à 8 % · S2
-DESCRIPTION:T1 · Semaine 2\n\n• 10' footing plat\n• 7 × 2' à 8 %\, r
- écup 2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu 
- sors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis · 7 × 2' à 8 %
+DESCRIPTION:T1 · Semaine 2\nAllure : 7\,5 km/h à 8 %\n\n• Échauffement
+  10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/7 · 2' — 8
+  % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 2/7 · 2' 
+ — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 3/7 
+ · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte
+  4/7 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• 
+ Côte 5/7 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\
+ n• Côte 6/7 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 k
+ m/h)\n• Côte 7/7 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat
+  (5 km/h)\n• Retour au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis — 7 × 2' à 8 % · S2
+DESCRIPTION:🏃 Côtes tapis · 7 × 2' à 8 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270113-9@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270113T123000
-DTEND;TZID=Europe/Paris:20270113T131500
-SUMMARY:💪 Full body — tractions +10 kg · S2
-DESCRIPTION:T1 · Semaine 2\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 5 reps à +10 kg — r
- epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
- oudes collés au corps) : 15 / 12 reps — repos 1'\n• 3. Squats : 3 × 
- 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\, 3 × 2' (re
- pos 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 r
- otations sous une corde tendue en fléchissant les genoux\, rounds suivant
- s shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' + plan
- che latérale 30'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270113T132000
+SUMMARY:💪 Full body · tractions +10 kg
+DESCRIPTION:T1 · Semaine 2\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 5 reps à +10 kg · repos 2'\n• Série 2 · supinatio
+ n — 5 reps à +10 kg · repos 2'\n• Série 3 · pronation — 5 reps 
+ à +10 kg · repos 2'\n• Série 4 · supination — 5 reps à +10 kg · 
+ repos 2'\n• Série 5 · pronation — 5 reps à +10 kg · repos 2'\n• 
+ Série 6 · supination — 5 reps à +10 kg · repos 2'\n• Série 1 · b
+ ras écartés — 15 reps · repos 1'\n• Série 2 · bras serrés — 12
+  reps · repos 1'\n• Série 3 · bras écartés — 15 reps · repos 1'\
+ n• Série 4 · bras serrés — 12 reps · repos 1'\n• Squats · séri
+ e 1 — 20 reps · poids du corps\n• Squats · série 2 — 20 reps · p
+ oids du corps\n• Squats · série 3 — 20 reps · poids du corps\n• E
+ squives latérales · 1'30 — Gauche\, droite\, genoux fléchis\, et une 
+ remise (2) après chaque esquive\n• Rotations sous la corde · 1'30 — 
+ Passer sous une corde tendue en pliant les jambes\, dos droit\n• Round 1
+  · 2' · 1 - 2 - 3 — direct avant\, direct arrière\, crochet avant\n
+ • Round 2 · 2' · 2 - 3 - 2 — direct arrière\, crochet avant\, direc
+ t arrière\n• Round 3 · 2' · 1 - 2 - 3 - 2 — direct avant\, direct a
+ rrière\, crochet avant\, direct arrière\n• Tour 1 — Planche 45'' + p
+ lanche latérale 30'' par côté · repos 30''\n• Tour 2 — Planche 45'
+ ' + planche latérale 30'' par côté · repos 30''\n• Tour 3 — Planch
+ e 45'' + planche latérale 30'' par côté · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +10 kg · S2
+DESCRIPTION:💪 Full body · tractions +10 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270114-10@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270114T203000
 DTEND;TZID=Europe/Paris:20270114T220000
 SUMMARY:🥊 Boxe
@@ -196,21 +233,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270115-11@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270115T123000
 DTEND;TZID=Europe/Paris:20270115T130500
-SUMMARY:🏃 Footing facile 35' · S2
-DESCRIPTION:T1 · Semaine 2\n\n• Allure conversation\, terrain plat.\n•
-  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+SUMMARY:🏃 Footing facile 35'
+DESCRIPTION:T1 · Semaine 2\nAllure : 6:50–7:20 /km\n\n• Footing 35' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 35' · S2
+DESCRIPTION:🏃 Footing facile 35'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270116-12@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270116T120000
 DTEND;TZID=Europe/Paris:20270116T133000
 SUMMARY:🥊 Boxe
@@ -224,21 +261,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270117-13@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270117T100000
 DTEND;TZID=Europe/Paris:20270117T110500
-SUMMARY:🏃 Sortie longue 9 km · S2
-DESCRIPTION:T1 · Semaine 2\n\n• 9 km en endurance fondamentale. Allure c
- onversation.
+SUMMARY:🏃 Sortie longue 9 km
+DESCRIPTION:T1 · Semaine 2\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 9 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire toute
+ s les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 9 km · S2
+DESCRIPTION:🏃 Sortie longue 9 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270118-14@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270118T193000
 DTEND;TZID=Europe/Paris:20270118T210000
 SUMMARY:🥊 Boxe
@@ -252,44 +290,65 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270119-15@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270119T123000
 DTEND;TZID=Europe/Paris:20270119T132000
-SUMMARY:🏃 Côtes tapis — 8 × 2' à 10 % · S3
-DESCRIPTION:T1 · Semaine 3\n\n• 10' footing plat\n• 8 × 2' à 10 %\, 
- récup 2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu
-  sors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis · 8 × 2' à 10 %
+DESCRIPTION:T1 · Semaine 3\nAllure : 7 km/h à 10 %\n\n• Échauffement 1
+ 0' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/8 · 2' — 10 
+ % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 2/8 · 2' — 
+ 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 3/8 · 2' 
+ — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 4/8 · 
+ 2' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 5/8 
+ · 2' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 6
+ /8 · 2' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côt
+ e 7/8 · 2' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• C
+ ôte 8/8 · 2' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n
+ • Retour au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis — 8 × 2' à 10 % · S3
+DESCRIPTION:🏃 Côtes tapis · 8 × 2' à 10 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270120-16@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270120T123000
-DTEND;TZID=Europe/Paris:20270120T131500
-SUMMARY:💪 Full body — tractions +12\,5 kg · S3
-DESCRIPTION:T1 · Semaine 3\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 5 reps à +12\,5 kg 
- — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serré
- es (coudes collés au corps) : 16 / 13 reps — repos 1'\n• 3. Squats : 
- 3 × 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\, 3 × 2
- ' (repos 30'') : round 1 esquives latérales gauche/droite + remise\, roun
- d 2 rotations sous une corde tendue en fléchissant les genoux\, rounds su
- ivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' +
-  planche latérale 30'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270120T132000
+SUMMARY:💪 Full body · tractions +12\,5 kg
+DESCRIPTION:T1 · Semaine 3\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 5 reps à +12\,5 kg · repos 2'\n• Série 2 · supina
+ tion — 5 reps à +12\,5 kg · repos 2'\n• Série 3 · pronation — 5 
+ reps à +12\,5 kg · repos 2'\n• Série 4 · supination — 5 reps à +1
+ 2\,5 kg · repos 2'\n• Série 5 · pronation — 5 reps à +12\,5 kg · 
+ repos 2'\n• Série 6 · supination — 5 reps à +12\,5 kg · repos 2'\n
+ • Série 1 · bras écartés — 16 reps · repos 1'\n• Série 2 · br
+ as serrés — 13 reps · repos 1'\n• Série 3 · bras écartés — 16 
+ reps · repos 1'\n• Série 4 · bras serrés — 13 reps · repos 1'\n
+ • Squats · série 1 — 20 reps · poids du corps\n• Squats · série
+  2 — 20 reps · poids du corps\n• Squats · série 3 — 20 reps · po
+ ids du corps\n• Esquives latérales · 1'30 — Gauche\, droite\, genoux
+  fléchis\, et une remise (2) après chaque esquive\n• Rotations sous la
+  corde · 1'30 — Passer sous une corde tendue en pliant les jambes\, dos
+  droit\n• Round 1 · 2' · 1 - 2 - 3 - 4 — direct avant\, direct arri
+ ère\, crochet avant\, crochet arrière\n• Round 2 · 2' · 1 - 4 - 1 - 
+ 4 — direct avant\, crochet arrière\, direct avant\, crochet arrière\n
+ • Round 3 · 2' · 2 - 3 - 2 — direct arrière\, crochet avant\, direc
+ t arrière\n• Tour 1 — Planche 45'' + planche latérale 30'' par côt
+ é · repos 30''\n• Tour 2 — Planche 45'' + planche latérale 30'' par
+  côté · repos 30''\n• Tour 3 — Planche 45'' + planche latérale 30'
+ ' par côté · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +12\,5 kg · S3
+DESCRIPTION:💪 Full body · tractions +12\,5 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270121-17@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270121T203000
 DTEND;TZID=Europe/Paris:20270121T220000
 SUMMARY:🥊 Boxe
@@ -303,21 +362,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270122-18@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270122T123000
 DTEND;TZID=Europe/Paris:20270122T130500
-SUMMARY:🏃 Footing facile 35' · S3
-DESCRIPTION:T1 · Semaine 3\n\n• Allure conversation\, terrain plat.\n•
-  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+SUMMARY:🏃 Footing facile 35'
+DESCRIPTION:T1 · Semaine 3\nAllure : 6:50–7:20 /km\n\n• Footing 35' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 35' · S3
+DESCRIPTION:🏃 Footing facile 35'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270123-19@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270123T120000
 DTEND;TZID=Europe/Paris:20270123T133000
 SUMMARY:🥊 Boxe
@@ -331,27 +390,28 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270124-20@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270124T100000
 DTEND;TZID=Europe/Paris:20270124T111500
-SUMMARY:🏃 Sortie longue 10 km · S3
-DESCRIPTION:T1 · Semaine 3\n\n• 10 km en endurance fondamentale. Boucle 
- plate et tranquille.
+SUMMARY:🏃 Sortie longue 10 km
+DESCRIPTION:T1 · Semaine 3\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 10 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire tout
+ es les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 10 km · S3
+DESCRIPTION:🏃 Sortie longue 10 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270125-21@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270125T193000
 DTEND;TZID=Europe/Paris:20270125T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.
+ ger.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -360,50 +420,61 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270126-22@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270126T123000
 DTEND;TZID=Europe/Paris:20270126T130500
-SUMMARY:🏃 Côtes tapis allégé — 5 × 2' à 8 % · S4
-DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• 10' footing\n• 5 × 2' à 
- 8 %\, récup 2'\n• 5' retour au calme\n• Intensité contrôlée : tu s
- ors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis allégé · 5 × 2' à 8 %
+DESCRIPTION:T1 · Semaine 4 (allégée)\nAllure : 7\,5 km/h à 8 %\n\n• 
+ Échauffement 10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/
+ 5 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Cô
+ te 2/5 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n
+ • Côte 3/5 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km
+ /h)\n• Côte 4/5 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à plat 
+ (5 km/h)\n• Côte 5/5 · 2' — 8 % à 7\,5 km/h\, puis 2' de marche à 
+ plat (5 km/h)\n• Retour au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis allégé — 5 × 2' à 8 % · S4
+DESCRIPTION:🏃 Côtes tapis allégé · 5 × 2' à 8 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270127-23@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270127T123000
-DTEND;TZID=Europe/Paris:20270127T131500
-SUMMARY:💪 Full body — tractions +5 kg · S4
-DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Échauffement 6' : jumping j
- acks\, rotations épaules et hanches\, 5 tractions et 10 pompes faciles\n
- • 1. Tractions 4 séries en alternant pronation / supination\, 5 reps à
-  +5 kg — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés /
-  serrées (coudes collés au corps) : 12 / 10 reps — repos 1'\n• 3. Sq
- uats : 2 × 20 au poids du corps — repos 1'\n• 4. Esquives et jambes\,
-  2 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise
- \, round 2 rotations sous une corde tendue en fléchissant les genoux\, ro
- unds suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche
-  45'' + planche latérale 30'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270127T132000
+SUMMARY:💪 Full body · tractions +5 kg
+DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Échauffement 6' — Jumping
+  jacks\, rotations épaules et hanches\, 5 tractions et 10 pompes faciles\
+ n• Série 1 · pronation — 5 reps à +5 kg · repos 2'\n• Série 2 
+ · supination — 5 reps à +5 kg · repos 2'\n• Série 3 · pronation 
+ — 5 reps à +5 kg · repos 2'\n• Série 4 · supination — 5 reps à 
+ +5 kg · repos 2'\n• Série 1 · bras écartés — 12 reps · repos 1'\
+ n• Série 2 · bras serrés — 10 reps · repos 1'\n• Série 3 · bra
+ s écartés — 12 reps\n• Squats · série 1 — 20 reps · poids du co
+ rps\n• Squats · série 2 — 20 reps · poids du corps\n• Esquives la
+ térales · 1' — Gauche\, droite\, genoux fléchis\, et une remise (2) a
+ près chaque esquive\n• Rotations sous la corde · 1' — Passer sous un
+ e corde tendue en pliant les jambes\, dos droit\n• Round 1 · 2' · 1 - 
+ 2 — direct avant\, direct arrière\n• Round 2 · 2' · 1 - 2 - 3 — d
+ irect avant\, direct arrière\, crochet avant\n• Tour 1 — Planche 45''
+  + planche latérale 30'' par côté · repos 30''\n• Tour 2 — Planche
+  45'' + planche latérale 30'' par côté · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +5 kg · S4
+DESCRIPTION:💪 Full body · tractions +5 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270128-24@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270128T203000
 DTEND;TZID=Europe/Paris:20270128T220000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.
+ ger.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -412,13 +483,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270130-25@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270130T120000
 DTEND;TZID=Europe/Paris:20270130T133000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.
+ ger.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -427,21 +498,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270131-26@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270131T100000
 DTEND;TZID=Europe/Paris:20270131T110000
-SUMMARY:🏃 Sortie longue 8 km (semaine allégée) · S4
-DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• 8 km très facile. On récup
- ère.
+SUMMARY:🏃 Sortie longue 8 km · allégée
+DESCRIPTION:T1 · Semaine 4 (allégée)\nAllure : 6:50–7:20 /km\n\n• So
+ rtie longue 8 km — 6:50–7:20 /km · régulier du début à la fin\n•
+  Boire toutes les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 8 km (semaine allégée) · S4
+DESCRIPTION:🏃 Sortie longue 8 km · allégée
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270201-27@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270201T193000
 DTEND;TZID=Europe/Paris:20270201T210000
 SUMMARY:🥊 Boxe
@@ -455,44 +527,63 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270202-28@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270202T123000
 DTEND;TZID=Europe/Paris:20270202T132000
-SUMMARY:🏃 Côtes tapis — 5 × 4' à 8 % · S5
-DESCRIPTION:T1 · Semaine 5\n\n• 10' footing\n• 5 × 4' à 8 %\, récup
-  2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu sors 
- de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis · 5 × 4' à 8 %
+DESCRIPTION:T1 · Semaine 5\nAllure : 7\,5 km/h à 8 %\n\n• Échauffement
+  10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/5 · 4' — 8
+  % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 2/5 · 4' 
+ — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 3/5 
+ · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte
+  4/5 · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• 
+ Côte 5/5 · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\
+ n• Retour au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis — 5 × 4' à 8 % · S5
+DESCRIPTION:🏃 Côtes tapis · 5 × 4' à 8 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270203-29@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270203T123000
-DTEND;TZID=Europe/Paris:20270203T131500
-SUMMARY:💪 Full body — tractions +12\,5 kg · S5
-DESCRIPTION:T1 · Semaine 5\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 5 reps à +12\,5 kg 
- — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serré
- es (coudes collés au corps) : 18 / 15 reps — repos 1'\n• 3. Squats : 
- 3 × 15 tempo (3'' de descente) — repos 1'\n• 4. Esquives et jambes\, 
- 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remis
- e\, round 2 rotations sous une corde tendue en fléchissant les genoux\, r
- ounds suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planch
- e 50'' + planche latérale 35'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270203T132000
+SUMMARY:💪 Full body · tractions +12\,5 kg
+DESCRIPTION:T1 · Semaine 5\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 5 reps à +12\,5 kg · repos 2'\n• Série 2 · supina
+ tion — 5 reps à +12\,5 kg · repos 2'\n• Série 3 · pronation — 5 
+ reps à +12\,5 kg · repos 2'\n• Série 4 · supination — 5 reps à +1
+ 2\,5 kg · repos 2'\n• Série 5 · pronation — 5 reps à +12\,5 kg · 
+ repos 2'\n• Série 6 · supination — 5 reps à +12\,5 kg · repos 2'\n
+ • Série 1 · bras écartés — 18 reps · repos 1'\n• Série 2 · br
+ as serrés — 15 reps · repos 1'\n• Série 3 · bras écartés — 18 
+ reps · repos 1'\n• Série 4 · bras serrés — 15 reps · repos 1'\n
+ • Squats · série 1 — 15 reps · descente lente 3''\n• Squats · s
+ érie 2 — 15 reps · descente lente 3''\n• Squats · série 3 — 15 r
+ eps · descente lente 3''\n• Esquives latérales · 2' — Gauche\, droi
+ te\, genoux fléchis\, et une remise (2) après chaque esquive\n• Rotati
+ ons sous la corde · 2' — Passer sous une corde tendue en pliant les jam
+ bes\, dos droit\n• Round 1 · 2'30 · 1 - 2 - 3 - 2 — direct avant\, d
+ irect arrière\, crochet avant\, direct arrière\n• Round 2 · 2'30 · 1
+  - 4 - 1 - 4 - 5 — direct avant\, crochet arrière\, direct avant\, croc
+ het arrière\, uppercut avant\n• Round 3 · 2'30 · 1 - 2 - 5 - 2 — di
+ rect avant\, direct arrière\, uppercut avant\, direct arrière\n• Tour 
+ 1 — Planche 50'' + planche latérale 35'' par côté · repos 30''\n• 
+ Tour 2 — Planche 50'' + planche latérale 35'' par côté · repos 30''\
+ n• Tour 3 — Planche 50'' + planche latérale 35'' par côté · repos 
+ 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +12\,5 kg · S5
+DESCRIPTION:💪 Full body · tractions +12\,5 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270204-30@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270204T203000
 DTEND;TZID=Europe/Paris:20270204T220000
 SUMMARY:🥊 Boxe
@@ -506,21 +597,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270205-31@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270205T123000
 DTEND;TZID=Europe/Paris:20270205T131000
-SUMMARY:🏃 Footing facile 40' · S5
-DESCRIPTION:T1 · Semaine 5\n\n• Allure conversation\, terrain plat.\n•
-  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+SUMMARY:🏃 Footing facile 40'
+DESCRIPTION:T1 · Semaine 5\nAllure : 6:50–7:20 /km\n\n• Footing 40' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 40' · S5
+DESCRIPTION:🏃 Footing facile 40'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270206-32@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270206T120000
 DTEND;TZID=Europe/Paris:20270206T133000
 SUMMARY:🥊 Boxe
@@ -534,20 +625,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270207-33@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270207T100000
 DTEND;TZID=Europe/Paris:20270207T112000
-SUMMARY:🏃 Sortie longue 11 km · S5
-DESCRIPTION:T1 · Semaine 5\n\n• 11 km en endurance fondamentale.
+SUMMARY:🏃 Sortie longue 11 km
+DESCRIPTION:T1 · Semaine 5\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 11 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire tout
+ es les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 11 km · S5
+DESCRIPTION:🏃 Sortie longue 11 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270208-34@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270208T193000
 DTEND;TZID=Europe/Paris:20270208T210000
 SUMMARY:🥊 Boxe
@@ -561,44 +654,63 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270209-35@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270209T123000
 DTEND;TZID=Europe/Paris:20270209T132500
-SUMMARY:🏃 Côtes tapis — 6 × 4' à 10 % · S6
-DESCRIPTION:T1 · Semaine 6\n\n• 10' footing\n• 6 × 4' à 10 %\, récu
- p 2' à plat\n• 5' retour au calme\n• Intensité contrôlée : tu sors
-  de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis · 6 × 4' à 10 %
+DESCRIPTION:T1 · Semaine 6\nAllure : 7 km/h à 10 %\n\n• Échauffement 1
+ 0' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/6 · 4' — 10 
+ % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 2/6 · 4' — 
+ 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 3/6 · 4' 
+ — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 4/6 · 
+ 4' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 5/6 
+ · 4' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Côte 6
+ /6 · 4' — 10 % à 7 km/h\, puis 2' de marche à plat (5 km/h)\n• Reto
+ ur au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis — 6 × 4' à 10 % · S6
+DESCRIPTION:🏃 Côtes tapis · 6 × 4' à 10 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270210-36@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270210T123000
-DTEND;TZID=Europe/Paris:20270210T131500
-SUMMARY:💪 Full body — tractions +15 kg · S6
-DESCRIPTION:T1 · Semaine 6\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 5 reps à +15 kg — r
- epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
- oudes collés au corps) : 18 / 15 reps — repos 1'\n• 3. Squats : 3 × 
- 15 tempo (3'' de descente) — repos 1'\n• 4. Esquives et jambes\, 3 × 
- 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise\, r
- ound 2 rotations sous une corde tendue en fléchissant les genoux\, rounds
-  suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche 50'
- ' + planche latérale 35'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270210T132000
+SUMMARY:💪 Full body · tractions +15 kg
+DESCRIPTION:T1 · Semaine 6\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 5 reps à +15 kg · repos 2'\n• Série 2 · supinatio
+ n — 5 reps à +15 kg · repos 2'\n• Série 3 · pronation — 5 reps 
+ à +15 kg · repos 2'\n• Série 4 · supination — 5 reps à +15 kg · 
+ repos 2'\n• Série 5 · pronation — 5 reps à +15 kg · repos 2'\n• 
+ Série 6 · supination — 5 reps à +15 kg · repos 2'\n• Série 1 · b
+ ras écartés — 18 reps · repos 1'\n• Série 2 · bras serrés — 15
+  reps · repos 1'\n• Série 3 · bras écartés — 18 reps · repos 1'\
+ n• Série 4 · bras serrés — 15 reps · repos 1'\n• Squats · séri
+ e 1 — 15 reps · descente lente 3''\n• Squats · série 2 — 15 reps 
+ · descente lente 3''\n• Squats · série 3 — 15 reps · descente lent
+ e 3''\n• Esquives latérales · 2' — Gauche\, droite\, genoux fléchis
+ \, et une remise (2) après chaque esquive\n• Rotations sous la corde ·
+  2' — Passer sous une corde tendue en pliant les jambes\, dos droit\n•
+  Round 1 · 2'30 · 1 - 6 - 3 - 2 — direct avant\, uppercut arrière\, c
+ rochet avant\, direct arrière\n• Round 2 · 2'30 · 1 - 2 - esquive - 2
+  — direct avant\, direct arrière\, esquive latérale\, direct arrière\
+ n• Round 3 · 2'30 · 3 - 2 - 3 — crochet avant\, direct arrière\, cr
+ ochet avant\n• Tour 1 — Planche 50'' + planche latérale 35'' par côt
+ é · repos 30''\n• Tour 2 — Planche 50'' + planche latérale 35'' par
+  côté · repos 30''\n• Tour 3 — Planche 50'' + planche latérale 35'
+ ' par côté · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +15 kg · S6
+DESCRIPTION:💪 Full body · tractions +15 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270211-37@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270211T203000
 DTEND;TZID=Europe/Paris:20270211T220000
 SUMMARY:🥊 Boxe
@@ -612,21 +724,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270212-38@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270212T123000
 DTEND;TZID=Europe/Paris:20270212T131000
-SUMMARY:🏃 Footing facile 40' · S6
-DESCRIPTION:T1 · Semaine 6\n\n• Allure conversation\, terrain plat.\n•
-  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+SUMMARY:🏃 Footing facile 40'
+DESCRIPTION:T1 · Semaine 6\nAllure : 6:50–7:20 /km\n\n• Footing 40' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 40' · S6
+DESCRIPTION:🏃 Footing facile 40'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270213-39@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270213T120000
 DTEND;TZID=Europe/Paris:20270213T133000
 SUMMARY:🥊 Boxe
@@ -640,21 +752,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270214-40@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270214T100000
 DTEND;TZID=Europe/Paris:20270214T112500
-SUMMARY:🏃 Sortie longue 12 km · S6
-DESCRIPTION:T1 · Semaine 6\n\n• 12 km en endurance fondamentale. Emporte
-  de l'eau.
+SUMMARY:🏃 Sortie longue 12 km
+DESCRIPTION:T1 · Semaine 6\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 12 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire tout
+ es les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 12 km · S6
+DESCRIPTION:🏃 Sortie longue 12 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270215-41@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270215T193000
 DTEND;TZID=Europe/Paris:20270215T210000
 SUMMARY:🥊 Boxe
@@ -668,45 +781,63 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270216-42@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270216T123000
 DTEND;TZID=Europe/Paris:20270216T132500
-SUMMARY:🏃 Côtes tapis — 3 × 8' à 10 % · S7
-DESCRIPTION:T1 · Semaine 7\n\n• 10' footing\n• 3 × 8' à 10 % (course
-  lente / marche rapide active)\, récup 3' à plat\n• 5' retour au calme
- \n• Intensité contrôlée : tu sors de la boxe d'hier\, pas de surrégi
- me.
+SUMMARY:🏃 Côtes tapis · 3 × 8' à 10 %
+DESCRIPTION:T1 · Semaine 7\nAllure : 6\,5 km/h à 10 %\n\n• Échauffemen
+ t 10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/3 · 8' — 
+ 10 % à 6\,5 km/h (course lente ou marche rapide active)\, puis 2' de marc
+ he à plat (5 km/h)\n• Côte 2/3 · 8' — 10 % à 6\,5 km/h (course len
+ te ou marche rapide active)\, puis 2' de marche à plat (5 km/h)\n• Côt
+ e 3/3 · 8' — 10 % à 6\,5 km/h (course lente ou marche rapide active)\,
+  puis 2' de marche à plat (5 km/h)\n• Retour au calme 5' — Marche ou 
+ trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis — 3 × 8' à 10 % · S7
+DESCRIPTION:🏃 Côtes tapis · 3 × 8' à 10 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270217-43@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270217T123000
-DTEND;TZID=Europe/Paris:20270217T131500
-SUMMARY:💪 Full body — tractions +15 kg · S7
-DESCRIPTION:T1 · Semaine 7\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 5 reps à +15 kg — r
- epos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (c
- oudes collés au corps) : 20 / 16 reps — repos 1'\n• 3. Squats : 3 × 
- 15 tempo (3'' de descente) — repos 1'\n• 4. Esquives et jambes\, 3 × 
- 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise\, r
- ound 2 rotations sous une corde tendue en fléchissant les genoux\, rounds
-  suivants shadow libre avec esquives\n• 5. Gainage 3 tours : planche 50'
- ' + planche latérale 35'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270217T132000
+SUMMARY:💪 Full body · tractions +15 kg
+DESCRIPTION:T1 · Semaine 7\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 5 reps à +15 kg · repos 2'\n• Série 2 · supinatio
+ n — 5 reps à +15 kg · repos 2'\n• Série 3 · pronation — 5 reps 
+ à +15 kg · repos 2'\n• Série 4 · supination — 5 reps à +15 kg · 
+ repos 2'\n• Série 5 · pronation — 5 reps à +15 kg · repos 2'\n• 
+ Série 6 · supination — 5 reps à +15 kg · repos 2'\n• Série 1 · b
+ ras écartés — 20 reps · repos 1'\n• Série 2 · bras serrés — 16
+  reps · repos 1'\n• Série 3 · bras écartés — 20 reps · repos 1'\
+ n• Série 4 · bras serrés — 16 reps · repos 1'\n• Squats · séri
+ e 1 — 15 reps · descente lente 3''\n• Squats · série 2 — 15 reps 
+ · descente lente 3''\n• Squats · série 3 — 15 reps · descente lent
+ e 3''\n• Esquives latérales · 2' — Gauche\, droite\, genoux fléchis
+ \, et une remise (2) après chaque esquive\n• Rotations sous la corde ·
+  2' — Passer sous une corde tendue en pliant les jambes\, dos droit\n•
+  Round 1 · 2'30 · 1 - 2 - 3 - 4 - 5 — direct avant\, direct arrière\,
+  crochet avant\, crochet arrière\, uppercut avant\n• Round 2 · 2'30 ·
+  1 - 1 - 2 - 3 - 2 — direct avant\, direct avant\, direct arrière\, cro
+ chet avant\, direct arrière\n• Round 3 · 2'30 · 2 - esquive - 2 - 3 
+ — direct arrière\, esquive latérale\, direct arrière\, crochet avant\
+ n• Tour 1 — Planche 50'' + planche latérale 35'' par côté · repos 
+ 30''\n• Tour 2 — Planche 50'' + planche latérale 35'' par côté · r
+ epos 30''\n• Tour 3 — Planche 50'' + planche latérale 35'' par côté
+  · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +15 kg · S7
+DESCRIPTION:💪 Full body · tractions +15 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270218-44@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270218T203000
 DTEND;TZID=Europe/Paris:20270218T220000
 SUMMARY:🥊 Boxe
@@ -720,21 +851,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270219-45@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270219T123000
 DTEND;TZID=Europe/Paris:20270219T131000
-SUMMARY:🏃 Footing facile 40' · S7
-DESCRIPTION:T1 · Semaine 7\n\n• Allure conversation\, terrain plat.\n•
-  Soupape : si tu es cuit\, tu sautes cette séance sans culpabiliser.
+SUMMARY:🏃 Footing facile 40'
+DESCRIPTION:T1 · Semaine 7\nAllure : 6:50–7:20 /km\n\n• Footing 40' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 40' · S7
+DESCRIPTION:🏃 Footing facile 40'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270220-46@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270220T120000
 DTEND;TZID=Europe/Paris:20270220T133000
 SUMMARY:🥊 Boxe
@@ -748,27 +879,29 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270221-47@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270221T100000
 DTEND;TZID=Europe/Paris:20270221T113500
-SUMMARY:🏃 Sortie longue 13 km · S7
-DESCRIPTION:T1 · Semaine 7\n\n• 13 km en endurance fondamentale. Teste u
- ne boisson / un gel à mi-parcours.
+SUMMARY:🏃 Sortie longue 13 km
+DESCRIPTION:T1 · Semaine 7\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 13 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire tout
+ es les 20' — Petites gorgées\n• Tester un gel ou une boisson à mi-pa
+ rcours — Pour savoir ce que ton ventre supporte le jour du trail
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 13 km · S7
+DESCRIPTION:🏃 Sortie longue 13 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270222-48@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270222T193000
 DTEND;TZID=Europe/Paris:20270222T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.
+ ger.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -777,50 +910,62 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270223-49@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270223T123000
 DTEND;TZID=Europe/Paris:20270223T131000
-SUMMARY:🏃 Côtes tapis allégé — 4 × 4' à 8 % · S8
-DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• 10' footing\n• 4 × 4' à 
- 8 %\, récup 2'\n• 5' retour au calme\n• Intensité contrôlée : tu s
- ors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Côtes tapis allégé · 4 × 4' à 8 %
+DESCRIPTION:T1 · Semaine 8 (allégée)\nAllure : 7\,5 km/h à 8 %\n\n• 
+ Échauffement 10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Côte 1/
+ 4 · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n• Cô
+ te 2/4 · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km/h)\n
+ • Côte 3/4 · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat (5 km
+ /h)\n• Côte 4/4 · 4' — 8 % à 7\,5 km/h\, puis 2' de marche à plat 
+ (5 km/h)\n• Retour au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Côtes tapis allégé — 4 × 4' à 8 % · S8
+DESCRIPTION:🏃 Côtes tapis allégé · 4 × 4' à 8 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270224-50@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270224T123000
-DTEND;TZID=Europe/Paris:20270224T131500
-SUMMARY:💪 Full body — tractions +5 kg · S8
-DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Échauffement 6' : jumping j
- acks\, rotations épaules et hanches\, 5 tractions et 10 pompes faciles\n
- • 1. Tractions 4 séries en alternant pronation / supination\, 5 reps à
-  +5 kg — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés /
-  serrées (coudes collés au corps) : 12 / 10 reps — repos 1'\n• 3. Sq
- uats : 2 × 15 tempo — repos 1'\n• 4. Esquives et jambes\, 2 × 2' (re
- pos 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 r
- otations sous une corde tendue en fléchissant les genoux\, rounds suivant
- s shadow libre avec esquives\n• 5. Gainage 3 tours : planche 45'' + plan
- che latérale 30'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270224T132000
+SUMMARY:💪 Full body · tractions +5 kg
+DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Échauffement 6' — Jumping
+  jacks\, rotations épaules et hanches\, 5 tractions et 10 pompes faciles\
+ n• Série 1 · pronation — 5 reps à +5 kg · repos 2'\n• Série 2 
+ · supination — 5 reps à +5 kg · repos 2'\n• Série 3 · pronation 
+ — 5 reps à +5 kg · repos 2'\n• Série 4 · supination — 5 reps à 
+ +5 kg · repos 2'\n• Série 1 · bras écartés — 12 reps · repos 1'\
+ n• Série 2 · bras serrés — 10 reps · repos 1'\n• Série 3 · bra
+ s écartés — 12 reps\n• Squats · série 1 — 15 reps · descente le
+ nte 3''\n• Squats · série 2 — 15 reps · descente lente 3''\n• Esq
+ uives latérales · 1' — Gauche\, droite\, genoux fléchis\, et une remi
+ se (2) après chaque esquive\n• Rotations sous la corde · 1' — Passer
+  sous une corde tendue en pliant les jambes\, dos droit\n• Round 1 · 2'
+  · 1 - 2 - 3 - 4 — direct avant\, direct arrière\, crochet avant\, cro
+ chet arrière\n• Round 2 · 2' · 1 - 4 - 1 - 4 - 5 — direct avant\, c
+ rochet arrière\, direct avant\, crochet arrière\, uppercut avant\n• To
+ ur 1 — Planche 45'' + planche latérale 30'' par côté · repos 30''\n
+ • Tour 2 — Planche 45'' + planche latérale 30'' par côté · repos 3
+ 0''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +5 kg · S8
+DESCRIPTION:💪 Full body · tractions +5 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270225-51@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270225T203000
 DTEND;TZID=Europe/Paris:20270225T220000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.
+ ger.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -829,13 +974,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270227-52@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270227T120000
 DTEND;TZID=Europe/Paris:20270227T133000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.
+ ger.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -844,20 +989,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270228-53@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270228T100000
 DTEND;TZID=Europe/Paris:20270228T111000
-SUMMARY:🏃 Sortie longue 10 km (semaine allégée) · S8
-DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• 10 km très facile.
+SUMMARY:🏃 Sortie longue 10 km · allégée
+DESCRIPTION:T1 · Semaine 8 (allégée)\nAllure : 6:50–7:20 /km\n\n• So
+ rtie longue 10 km — 6:50–7:20 /km · régulier du début à la fin\n
+ • Boire toutes les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 10 km (semaine allégée) · S8
+DESCRIPTION:🏃 Sortie longue 10 km · allégée
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270301-54@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270301T193000
 DTEND;TZID=Europe/Paris:20270301T210000
 SUMMARY:🥊 Boxe
@@ -871,45 +1018,63 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270302-55@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270302T123000
 DTEND;TZID=Europe/Paris:20270302T132500
-SUMMARY:🏃 Tempo — 3 × 8' allure semi · S9
-DESCRIPTION:T1 · Semaine 9\n\n• 15' footing\n• 3 × 8' à ~6:00/km (al
- lure semi\, 'confortablement dur')\, récup 2' trot\n• 5' retour au calm
- e\n• Intensité contrôlée : tu sors de la boxe d'hier\, pas de surrég
- ime.
+SUMMARY:🏃 Tempo · 3 × 8' allure semi
+DESCRIPTION:T1 · Semaine 9\nAllure : 6:00–6:10 /km\n\n• Échauffement 
+ 15' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Bloc tempo 1/3 · 8' 
+ — 6:00–6:10 /km (≈ 9\,8 km/h)\, puis 2' de trot\n• Bloc tempo 2/3 
+ · 8' — 6:00–6:10 /km (≈ 9\,8 km/h)\, puis 2' de trot\n• Bloc temp
+ o 3/3 · 8' — 6:00–6:10 /km (≈ 9\,8 km/h)\, puis 2' de trot\n• Ret
+ our au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Tempo — 3 × 8' allure semi · S9
+DESCRIPTION:🏃 Tempo · 3 × 8' allure semi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270303-56@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270303T123000
-DTEND;TZID=Europe/Paris:20270303T131500
-SUMMARY:💪 Full body — tractions +17\,5 kg · S9
-DESCRIPTION:T1 · Semaine 9\n\n• Échauffement 6' : jumping jacks\, rotat
- ions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tracti
- ons 6 séries en alternant pronation / supination\, 4 reps à +17\,5 kg 
- — repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serré
- es (coudes collés au corps) : 20 / 18 reps — repos 1'\n• 3. Squats : 
- 3 × 12 goblet squat (haltère contre la poitrine) — repos 1'\n• 4. Es
- quives et jambes\, 4 × 2' (repos 30'') : round 1 esquives latérales gauc
- he/droite + remise\, round 2 rotations sous une corde tendue en fléchissa
- nt les genoux\, rounds suivants shadow libre avec esquives\n• 5. Gainage
-  3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270303T132000
+SUMMARY:💪 Full body · tractions +17\,5 kg
+DESCRIPTION:T1 · Semaine 9\n\n• Échauffement 6' — Jumping jacks\, rot
+ ations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série 
+ 1 · pronation — 4 reps à +17\,5 kg · repos 2'\n• Série 2 · supina
+ tion — 4 reps à +17\,5 kg · repos 2'\n• Série 3 · pronation — 4 
+ reps à +17\,5 kg · repos 2'\n• Série 4 · supination — 4 reps à +1
+ 7\,5 kg · repos 2'\n• Série 5 · pronation — 4 reps à +17\,5 kg · 
+ repos 2'\n• Série 6 · supination — 4 reps à +17\,5 kg · repos 2'\n
+ • Série 1 · bras écartés — 20 reps · repos 1'\n• Série 2 · br
+ as serrés — 18 reps · repos 1'\n• Série 3 · bras écartés — 20 
+ reps · repos 1'\n• Série 4 · bras serrés — 18 reps · repos 1'\n
+ • Squats · série 1 — 12 reps · goblet\, haltère contre la poitrine
+ \n• Squats · série 2 — 12 reps · goblet\, haltère contre la poitri
+ ne\n• Squats · série 3 — 12 reps · goblet\, haltère contre la poit
+ rine\n• Esquives latérales · 2' — Gauche\, droite\, genoux fléchis\
+ , et une remise (2) après chaque esquive\n• Rotations sous la corde · 
+ 2' — Passer sous une corde tendue en pliant les jambes\, dos droit\n• 
+ Round 1 · 2' · 1 - 2 - 3 - 2 — direct avant\, direct arrière\, croche
+ t avant\, direct arrière\n• Round 2 · 2' · 1 - 2 - esquive - 2 - 3 
+ — direct avant\, direct arrière\, esquive latérale\, direct arrière\,
+  crochet avant\n• Round 3 · 2' · 1 - 4 - 1 - 4 - 5 — direct avant\, 
+ crochet arrière\, direct avant\, crochet arrière\, uppercut avant\n• R
+ ound 4 · 2' · libre — Shadow libre : mélange tout ce que tu as travai
+ llé\n• Tour 1 — Planche 60'' + planche latérale 40'' par côté · r
+ epos 30''\n• Tour 2 — Planche 60'' + planche latérale 40'' par côté
+  · repos 30''\n• Tour 3 — Planche 60'' + planche latérale 40'' par c
+ ôté · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +17\,5 kg · S9
+DESCRIPTION:💪 Full body · tractions +17\,5 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270304-57@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270304T203000
 DTEND;TZID=Europe/Paris:20270304T220000
 SUMMARY:🥊 Boxe
@@ -923,21 +1088,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270305-58@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270305T123000
 DTEND;TZID=Europe/Paris:20270305T131500
-SUMMARY:🏃 Footing facile 45' · S9
-DESCRIPTION:T1 · Semaine 9\n\n• Allure conversation\, terrain plat.\n•
-  Obligatoire à partir de S9 : c'est du volume utile pour le trail.
+SUMMARY:🏃 Footing facile 45'
+DESCRIPTION:T1 · Semaine 9\nAllure : 6:50–7:20 /km\n\n• Footing 45' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 45' · S9
+DESCRIPTION:🏃 Footing facile 45'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270306-59@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270306T120000
 DTEND;TZID=Europe/Paris:20270306T133000
 SUMMARY:🥊 Boxe
@@ -951,21 +1116,23 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270307-60@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270307T100000
 DTEND;TZID=Europe/Paris:20270307T114000
-SUMMARY:🏃 Sortie longue 14 km · S9
-DESCRIPTION:T1 · Semaine 9\n\n• 14 km en endurance fondamentale. Finis l
- es 2 derniers km un peu plus vite si tu te sens bien.
+SUMMARY:🏃 Sortie longue 14 km
+DESCRIPTION:T1 · Semaine 9\nAllure : 6:50–7:20 /km\n\n• Sortie longue 
+ 14 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire tout
+ es les 20' — Petites gorgées\n• 2 derniers km un peu plus vite — ~6
+ :30 /km\, seulement si tu te sens bien
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 14 km · S9
+DESCRIPTION:🏃 Sortie longue 14 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270308-61@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270308T193000
 DTEND;TZID=Europe/Paris:20270308T210000
 SUMMARY:🥊 Boxe
@@ -979,45 +1146,62 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270309-62@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270309T123000
 DTEND;TZID=Europe/Paris:20270309T132500
-SUMMARY:🏃 Montée continue — 30' à 12 % · S10
-DESCRIPTION:T1 · Semaine 10\n\n• 10' footing plat\n• 30' marche rapide
-  / course lente à 12 % sans t'arrêter (≈ 300 m D+)\n• 10' footing pl
- at facile\n• Intensité contrôlée : tu sors de la boxe d'hier\, pas de
-  surrégime.
+SUMMARY:🏃 Montée continue · 30' à 12 %
+DESCRIPTION:T1 · Semaine 10\nAllure : 6 km/h à 12 %\n\n• Échauffement 
+ 10' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Montée 1/3 · 10' —
+  12 % à 6 km/h\n• Montée 2/3 · 10' — 12 % à 6 km/h\n• Montée 3/
+ 3 · 10' — 12 % à 6 km/h\, sans tenir les barres\n• Footing 10' — 
+ À plat\, 8 km/h
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Montée continue — 30' à 12 % · S10
+DESCRIPTION:🏃 Montée continue · 30' à 12 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270310-63@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270310T123000
-DTEND;TZID=Europe/Paris:20270310T131500
-SUMMARY:💪 Full body — tractions +20 kg · S10
-DESCRIPTION:T1 · Semaine 10\n\n• Échauffement 6' : jumping jacks\, rota
- tions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tract
- ions 6 séries en alternant pronation / supination\, 4 reps à +20 kg — 
- repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (
- coudes collés au corps) : 22 / 18 reps — repos 1'\n• 3. Squats : 3 ×
-  12 goblet squat — repos 1'\n• 4. Esquives et jambes\, 4 × 2' (repos 
- 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 rotat
- ions sous une corde tendue en fléchissant les genoux\, rounds suivants sh
- adow libre avec esquives\n• 5. Gainage 3 tours : planche 60'' + planche 
- latérale 40'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270310T132000
+SUMMARY:💪 Full body · tractions +20 kg
+DESCRIPTION:T1 · Semaine 10\n\n• Échauffement 6' — Jumping jacks\, ro
+ tations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série
+  1 · pronation — 4 reps à +20 kg · repos 2'\n• Série 2 · supinati
+ on — 4 reps à +20 kg · repos 2'\n• Série 3 · pronation — 4 reps 
+ à +20 kg · repos 2'\n• Série 4 · supination — 4 reps à +20 kg · 
+ repos 2'\n• Série 5 · pronation — 4 reps à +20 kg · repos 2'\n• 
+ Série 6 · supination — 4 reps à +20 kg · repos 2'\n• Série 1 · b
+ ras écartés — 22 reps · repos 1'\n• Série 2 · bras serrés — 18
+  reps · repos 1'\n• Série 3 · bras écartés — 22 reps · repos 1'\
+ n• Série 4 · bras serrés — 18 reps · repos 1'\n• Squats · séri
+ e 1 — 12 reps · goblet\, haltère contre la poitrine\n• Squats · sé
+ rie 2 — 12 reps · goblet\, haltère contre la poitrine\n• Squats · s
+ érie 3 — 12 reps · goblet\, haltère contre la poitrine\n• Esquives 
+ latérales · 2' — Gauche\, droite\, genoux fléchis\, et une remise (2)
+  après chaque esquive\n• Rotations sous la corde · 2' — Passer sous 
+ une corde tendue en pliant les jambes\, dos droit\n• Round 1 · 2' · 1 
+ - 1 - 2 - 3 - 2 — direct avant\, direct avant\, direct arrière\, croche
+ t avant\, direct arrière\n• Round 2 · 2' · 1 - 2 - 5 - 2 — direct a
+ vant\, direct arrière\, uppercut avant\, direct arrière\n• Round 3 · 
+ 2' · 3 - 2 - rotation - 3 - 2 — crochet avant\, direct arrière\, rotat
+ ion sous le coup\, crochet avant\, direct arrière\n• Round 4 · 2' · l
+ ibre — Shadow libre : mélange tout ce que tu as travaillé\n• Tour 1 
+ — Planche 60'' + planche latérale 40'' par côté · repos 30''\n• To
+ ur 2 — Planche 60'' + planche latérale 40'' par côté · repos 30''\n
+ • Tour 3 — Planche 60'' + planche latérale 40'' par côté · repos 3
+ 0''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +20 kg · S10
+DESCRIPTION:💪 Full body · tractions +20 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270311-64@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270311T203000
 DTEND;TZID=Europe/Paris:20270311T220000
 SUMMARY:🥊 Boxe
@@ -1031,21 +1215,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270312-65@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270312T123000
 DTEND;TZID=Europe/Paris:20270312T131500
-SUMMARY:🏃 Footing facile 45' · S10
-DESCRIPTION:T1 · Semaine 10\n\n• Allure conversation\, terrain plat.\n
- • Obligatoire à partir de S9 : c'est du volume utile pour le trail.
+SUMMARY:🏃 Footing facile 45'
+DESCRIPTION:T1 · Semaine 10\nAllure : 6:50–7:20 /km\n\n• Footing 45' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 45' · S10
+DESCRIPTION:🏃 Footing facile 45'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270313-66@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270313T120000
 DTEND;TZID=Europe/Paris:20270313T133000
 SUMMARY:🥊 Boxe
@@ -1059,21 +1243,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270314-67@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270314T100000
 DTEND;TZID=Europe/Paris:20270314T115000
-SUMMARY:🏃 Sortie longue 15 km · S10
-DESCRIPTION:T1 · Semaine 10\n\n• 15 km en endurance fondamentale. C'est 
- la plus longue du trimestre.
+SUMMARY:🏃 Sortie longue 15 km
+DESCRIPTION:T1 · Semaine 10\nAllure : 6:50–7:20 /km\n\n• Sortie longue
+  15 km — 6:50–7:20 /km · régulier du début à la fin\n• Boire tou
+ tes les 20' — Petites gorgées
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 15 km · S10
+DESCRIPTION:🏃 Sortie longue 15 km
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270315-68@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270315T193000
 DTEND;TZID=Europe/Paris:20270315T210000
 SUMMARY:🥊 Boxe
@@ -1087,44 +1272,62 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270316-69@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270316T123000
 DTEND;TZID=Europe/Paris:20270316T132000
-SUMMARY:🏃 Tempo — 2 × 12' allure semi · S11
-DESCRIPTION:T1 · Semaine 11\n\n• 15' footing\n• 2 × 12' à ~6:00/km\,
-  récup 3' trot\n• 5' retour au calme\n• Intensité contrôlée : tu s
- ors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Tempo · 2 × 12' allure semi
+DESCRIPTION:T1 · Semaine 11\nAllure : 6:00–6:10 /km\n\n• Échauffement
+  15' — Footing à plat\, 8\,5 km/h (~7:00/km)\n• Bloc tempo 1/2 · 12'
+  — 6:00–6:10 /km (≈ 9\,8 km/h)\, puis 3' de trot\n• Bloc tempo 2/2
+  · 12' — 6:00–6:10 /km (≈ 9\,8 km/h)\, puis 3' de trot\n• Retour 
+ au calme 5' — Marche ou trot très lent
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Tempo — 2 × 12' allure semi · S11
+DESCRIPTION:🏃 Tempo · 2 × 12' allure semi
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270317-70@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270317T123000
-DTEND;TZID=Europe/Paris:20270317T131500
-SUMMARY:💪 Full body — tractions +20 kg · S11
-DESCRIPTION:T1 · Semaine 11\n\n• Échauffement 6' : jumping jacks\, rota
- tions épaules et hanches\, 5 tractions et 10 pompes faciles\n• 1. Tract
- ions 6 séries en alternant pronation / supination\, 4 reps à +20 kg — 
- repos 2'\n• 2. Pompes 4 séries en alternant bras écartés / serrées (
- coudes collés au corps) : 22 / 20 reps — repos 1'\n• 3. Squats : 3 ×
-  12 goblet squat — repos 1'\n• 4. Esquives et jambes\, 4 × 2' (repos 
- 30'') : round 1 esquives latérales gauche/droite + remise\, round 2 rotat
- ions sous une corde tendue en fléchissant les genoux\, rounds suivants sh
- adow libre avec esquives\n• 5. Gainage 3 tours : planche 60'' + planche 
- latérale 40'' par côté — repos 30''
+DTEND;TZID=Europe/Paris:20270317T132000
+SUMMARY:💪 Full body · tractions +20 kg
+DESCRIPTION:T1 · Semaine 11\n\n• Échauffement 6' — Jumping jacks\, ro
+ tations épaules et hanches\, 5 tractions et 10 pompes faciles\n• Série
+  1 · pronation — 4 reps à +20 kg · repos 2'\n• Série 2 · supinati
+ on — 4 reps à +20 kg · repos 2'\n• Série 3 · pronation — 4 reps 
+ à +20 kg · repos 2'\n• Série 4 · supination — 4 reps à +20 kg · 
+ repos 2'\n• Série 5 · pronation — 4 reps à +20 kg · repos 2'\n• 
+ Série 6 · supination — 4 reps à +20 kg · repos 2'\n• Série 1 · b
+ ras écartés — 22 reps · repos 1'\n• Série 2 · bras serrés — 20
+  reps · repos 1'\n• Série 3 · bras écartés — 22 reps · repos 1'\
+ n• Série 4 · bras serrés — 20 reps · repos 1'\n• Squats · séri
+ e 1 — 12 reps · goblet\, haltère contre la poitrine\n• Squats · sé
+ rie 2 — 12 reps · goblet\, haltère contre la poitrine\n• Squats · s
+ érie 3 — 12 reps · goblet\, haltère contre la poitrine\n• Esquives 
+ latérales · 2' — Gauche\, droite\, genoux fléchis\, et une remise (2)
+  après chaque esquive\n• Rotations sous la corde · 2' — Passer sous 
+ une corde tendue en pliant les jambes\, dos droit\n• Round 1 · 2' · 1 
+ - 2 - 3 - 4 - 5 - 6 — direct avant\, direct arrière\, crochet avant\, c
+ rochet arrière\, uppercut avant\, uppercut arrière\n• Round 2 · 2' ·
+  2 - 3 - 2 - esquive - 2 — direct arrière\, crochet avant\, direct arri
+ ère\, esquive latérale\, direct arrière\n• Round 3 · 2' · 1 - 6 - 3
+  - 2 — direct avant\, uppercut arrière\, crochet avant\, direct arrièr
+ e\n• Round 4 · 2' · libre — Shadow libre : mélange tout ce que tu a
+ s travaillé\n• Tour 1 — Planche 60'' + planche latérale 40'' par cô
+ té · repos 30''\n• Tour 2 — Planche 60'' + planche latérale 40'' pa
+ r côté · repos 30''\n• Tour 3 — Planche 60'' + planche latérale 40
+ '' par côté · repos 30''
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:💪 Full body — tractions +20 kg · S11
+DESCRIPTION:💪 Full body · tractions +20 kg
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270318-71@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270318T203000
 DTEND;TZID=Europe/Paris:20270318T220000
 SUMMARY:🥊 Boxe
@@ -1138,21 +1341,21 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270319-72@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270319T123000
 DTEND;TZID=Europe/Paris:20270319T131000
-SUMMARY:🏃 Footing facile 40' · S11
-DESCRIPTION:T1 · Semaine 11\n\n• Allure conversation\, terrain plat.\n
- • Obligatoire à partir de S9 : c'est du volume utile pour le trail.
+SUMMARY:🏃 Footing facile 40'
+DESCRIPTION:T1 · Semaine 11\nAllure : 6:50–7:20 /km\n\n• Footing 40' 
+ — Terrain plat\, allure conversation
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing facile 40' · S11
+DESCRIPTION:🏃 Footing facile 40'
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270320-73@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270320T120000
 DTEND;TZID=Europe/Paris:20270320T133000
 SUMMARY:🥊 Boxe
@@ -1166,21 +1369,22 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270321-74@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270321T100000
 DTEND;TZID=Europe/Paris:20270321T114000
-SUMMARY:🏃 Sortie longue 12 km + 15' tapis 12 % · S11
-DESCRIPTION:T1 · Semaine 11\n\n• 12 km facile\, puis 15' de marche rapid
- e à 12 % sur tapis (si tu passes à la salle). Sinon 13 km.
+SUMMARY:🏃 Sortie longue 12 km + 15' à 12 %
+DESCRIPTION:T1 · Semaine 11\nAllure : 6:50–7:20 /km\n\n• Sortie longue
+  12 km — 6:50–7:20 /km\n• Tapis 15' à 12 % — Marche rapide\, 6 km
+ /h (sinon 13 km dehors)
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Sortie longue 12 km + 15' tapis 12 % · S11
+DESCRIPTION:🏃 Sortie longue 12 km + 15' à 12 %
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270322-75@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270322T193000
 DTEND;TZID=Europe/Paris:20270322T210000
 SUMMARY:🥊 Boxe
@@ -1194,39 +1398,43 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270323-76@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270323T123000
 DTEND;TZID=Europe/Paris:20270323T130500
-SUMMARY:🏃 Footing + 4 accélérations · S12
-DESCRIPTION:T1 · Semaine 12\n\n• 30' footing facile\n• 4 × 20'' accé
- lérations progressives\, récup 1'\n• Rien de plus : test dimanche\n•
-  Intensité contrôlée : tu sors de la boxe d'hier\, pas de surrégime.
+SUMMARY:🏃 Footing + 4 accélérations
+DESCRIPTION:T1 · Semaine 12\nAllure : 6:50–7:20 /km\n\n• Footing 30' 
+ — 6:50–7:20 /km\n• Accélération 1/4 · 20'' — Progressive jusqu'
+ à ~5:00/km\, puis 1' de marche\n• Accélération 2/4 · 20'' — Progre
+ ssive jusqu'à ~5:00/km\, puis 1' de marche\n• Accélération 3/4 · 20'
+ ' — Progressive jusqu'à ~5:00/km\, puis 1' de marche\n• Accélératio
+ n 4/4 · 20'' — Progressive jusqu'à ~5:00/km\, puis 1' de marche
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🏃 Footing + 4 accélérations · S12
+DESCRIPTION:🏃 Footing + 4 accélérations
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270324-77@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270324T123000
-DTEND;TZID=Europe/Paris:20270324T131500
-SUMMARY:🎯 TEST force fin T1 · S12
-DESCRIPTION:T1 · Semaine 12\n\n• Échauffement complet 10' + 2 séries d
- e 3 tractions faciles\n• 1. Max tractions pronation strictes au poids du
-  corps — objectif ≥ 12\n• Repos 5'\n• 2. Max tractions pronation 
- à +15 kg — objectif ≥ 5\n• Repos 5'\n• 3. Max pompes strictes d'a
- ffilée — objectif ≥ 40\n• Note tout dans la page (section Tests)
+DTEND;TZID=Europe/Paris:20270324T132000
+SUMMARY:🎯 TEST force fin T1
+DESCRIPTION:T1 · Semaine 12\n\n• Échauffement 10' — Mobilité + 2 sé
+ ries de 3 tractions faciles\n• Max tractions pronation strictes — Poid
+ s du corps · objectif 12 ou plus · puis 5' de repos\n• Max tractions p
+ ronation à +15 kg — Objectif 5 ou plus · puis 5' de repos\n• Max pom
+ pes strictes d'affilée — Objectif 40 ou plus\n• Noter les résultats 
+ — Onglet Plan\, test T1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🎯 TEST force fin T1 · S12
+DESCRIPTION:🎯 TEST force fin T1
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270325-78@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270325T203000
 DTEND;TZID=Europe/Paris:20270325T220000
 SUMMARY:🥊 Boxe
@@ -1240,7 +1448,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270327-79@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270327T120000
 DTEND;TZID=Europe/Paris:20270327T133000
 SUMMARY:🥊 Boxe
@@ -1254,17 +1462,19 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:plan2027-t1-20270328-80@william
-DTSTAMP:20261217T150000Z
+DTSTAMP:20261217T170000Z
 DTSTART;TZID=Europe/Paris:20270328T100000
 DTEND;TZID=Europe/Paris:20270328T113000
-SUMMARY:🎯 TEST — 10 km chrono · S12
-DESCRIPTION:T1 · Semaine 12\n\n• Échauffement 15' + 3 accélérations. 
- 10 km sur boucle plate\, à fond mais régulier. Objectif T1 : moins de 58
- '00. Note ton temps dans la page.
+SUMMARY:🎯 TEST · 10 km chrono
+DESCRIPTION:T1 · Semaine 12\nAllure : 5:48 /km\n\n• Footing 15' — 6:50
+ –7:20 /km\n• 3 accélérations de 20'' — Jusqu'à l'allure du test\n
+ • Km 1 à 3 — 5:50 /km\, tu te retiens\n• Km 4 à 7 — 5:45–5:50 
+ /km\n• Km 8 à 10 — Tout ce qu'il te reste\n• Noter le chrono — On
+ glet Plan\, test T1
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
-DESCRIPTION:🎯 TEST — 10 km chrono · S12
+DESCRIPTION:🎯 TEST · 10 km chrono
 END:VALARM
 END:VEVENT
 END:VCALENDAR
