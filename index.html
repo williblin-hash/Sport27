@@ -2,317 +2,368 @@
 <html lang="fr"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Entraînement 2027</title>
+<meta name="claude:search" content="Application d'entraînement sportif 2027 en cinq onglets qu'on fait glisser : séance du jour avec icône, calendrier du mois à colorier par activité, programme de la semaine, vue de l'année avec statistiques, et plan en quatre trimestres avec tests chiffrés. Thème de couleur au choix, petits sons, sauvegarde des données. Style carnet de coach.">
 <link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Entraînement"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="theme-color" content="#d7263d">
-<meta name="claude:search" content="Plan d'entraînement sportif annuel en quatre trimestres : boxe anglaise trois fois par semaine, préparation trail, musculation au poids du corps. La page montre la séance du jour, le programme semaine par semaine avec cases à cocher, les tests et objectifs chiffrés de fin de trimestre, un calendrier annuel personnalisable jour par jour et un suivi du poids. Style carnet de coach, rouge et blanc.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600&family=Inter:wght@400;600&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f1f1f1);--mute:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#e4e4e4,#2c2c2c);--red:light-dark(#d7263d,#b31f33);--soft:light-dark(#f6f6f6,#1c1c1c);--box:#d7263d;--run:light-dark(#1f6feb,#5b9bff);--force:light-dark(#141414,#f1f1f1);--test:light-dark(#c47f00,#ffb733)}
+:root{color-scheme:light dark;--acc:#d7263d;--bg:light-dark(#fff,#121212);--ink:light-dark(#141414,#f1f1f1);--mute:light-dark(#5d5d5d,#a9a9a9);--line:light-dark(#e4e4e4,#2c2c2c);--soft:light-dark(#f4f4f4,#1c1c1c);--cell:light-dark(#e6e6e6,#2a2a2a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
-html,body{margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+html,body{margin:0;height:100%}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow:hidden;display:flex;flex-direction:column}
 h1,h2,h3{font-family:Oswald,Impact,sans-serif;font-weight:600;line-height:1.05;margin:0}
-.band{padding-block:clamp(24px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1000px;margin:0 auto}
-button,input{font:inherit}input{font-size:16px}
-:focus-visible{outline:3px solid var(--test);outline-offset:2px}
-.scroll{overflow-x:auto;display:flex;gap:8px;padding-bottom:4px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body>
-<style>
-#hero{background:var(--red);color:#fff;padding-top:max(24px,env(safe-area-inset-top))}
-.cal{display:inline-flex;align-items:center;min-height:44px;margin-top:18px;padding:0 18px;border-radius:99px;background:#fff;color:#d7263d;font-weight:600;text-decoration:none}
-#hero .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-#hero h1{font-size:clamp(34px,6vw,52px)}
-#hero .when{font-family:Oswald,sans-serif;font-size:18px;opacity:.9;letter-spacing:.01em}
-#today{margin-top:20px;display:grid;gap:14px}
-.card{background:#fff;color:#141414;border-radius:14px;padding:18px 18px 14px}
-.card h2{font-size:clamp(24px,4vw,32px);margin:4px 0 10px}
+button,input,select,textarea{font:inherit;color:inherit}input,select,textarea{font-size:16px}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.btn{min-height:44px;padding:0 16px;border-radius:10px;border:1px solid var(--line);background:var(--bg);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.ib{width:44px;height:44px;border-radius:50%;border:0;background:transparent;display:grid;place-items:center;cursor:pointer;color:inherit}
+.ib svg{width:24px;height:24px}
 .tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 10px;border-radius:99px;color:#fff}
-.k-boxe{background:#d7263d}.k-run{background:#1f6feb}.k-force{background:#141414}.k-test{background:#c47f00}
-.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
-.meta{font-size:14px;color:#5d5d5d;margin-top:2px}
-.done{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:44px;font-weight:600;cursor:pointer}
-.done input{width:24px;height:24px;accent-color:#d7263d}
-.next{font-size:15px;opacity:.95;margin-top:2px}
-</style>
-<header id="hero" class="band"><div class="wrap">
- <div class="top"><h1>Entraînement 2027</h1><div class="when" id="todayLbl"></div></div>
- <p class="next" id="heroSub"></p>
- <div id="today"></div>
- <a class="cal" href="Entrainement-2027-T1.ics">Ajouter le T1 à mon calendrier</a>
-</div></header>
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
 
 <style>
-#prog h2.sec{font-size:clamp(28px,4.5vw,40px);margin-bottom:6px}
-.lead{color:var(--mute);margin:0 0 16px}
-.chip{flex:none;min-height:44px;min-width:56px;padding:0 14px;border-radius:99px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer;font-weight:600}
-.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-.chip.dl{border-style:dashed}
-#wkInfo{margin:14px 0 6px;font-weight:600}
-.day{display:grid;grid-template-columns:64px minmax(0,1fr) 44px;gap:12px;align-items:start;padding:14px 0;border-top:1px solid var(--line)}
-.day .dt{font-family:Oswald,sans-serif;font-size:15px;line-height:1.2}
-.day .dt b{display:block;font-size:24px}
-.day h3{font-size:19px;font-family:Inter,sans-serif;font-weight:600;margin:2px 0 4px}
-.day details summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:28px}
-.day ul{margin:6px 0 0;padding-left:20px}
-.day input{width:26px;height:26px;margin:8px;accent-color:var(--red)}
-.day.ok h3{text-decoration:line-through;opacity:.55}
-.day.now{background:var(--soft);border-radius:10px;padding-inline:10px}
-.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:6px 0 2px}.bar i{display:block;height:100%;background:var(--red)}
+#tabs{flex:1;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+#tabs::-webkit-scrollbar{display:none}
+.pane{flex:0 0 100%;height:100%;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always;padding:max(16px,env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 24px max(16px,env(safe-area-inset-left))}
+.in{max-width:560px;margin:0 auto}
+.ph{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.ph h2{font-size:30px}
+.lead{color:var(--mute);margin:0 0 12px;font-size:15px}
+#nav{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+#nav button{min-height:56px;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:13px;font-weight:600;color:var(--mute)}
+#nav svg{width:22px;height:22px}
+#nav button[aria-current=true]{color:var(--acc)}
 </style>
-<section id="prog" class="band"><div class="wrap">
- <h2 class="sec">Trimestre 1 — Fondations</h2>
- <p class="lead">4 janvier → 28 mars · construire la base de course sans blessure, séance du mercredi fixe : tractions, pompes, squats, esquives, gainage. Semaines 4 et 8 allégées (tirets).</p>
- <div class="scroll" id="wks" role="group" aria-label="Semaines"></div>
+<main id="tabs">
+
+<style>
+#p0{background:var(--acc);color:#fff}
+#p0 .ph{margin-bottom:6px}
+.kick{font-size:15px;font-weight:600;opacity:.9}
+#bigDate{font-size:clamp(40px,11vw,56px);margin:2px 0 6px}
+#wkLbl{font-size:15px;opacity:.95;margin-bottom:16px}
+.card{position:relative;background:#fff;color:#141414;border-radius:16px;padding:18px 18px 12px;margin-bottom:12px}
+.card .ico{position:absolute;top:14px;right:14px;width:56px;height:56px;color:var(--acc)}
+.card .time{font-family:Oswald,sans-serif;font-size:22px;margin-top:6px}
+.card h3{font-size:26px;margin:4px 64px 10px 0}
+.card ul{margin:0;padding-left:20px}.card li{margin:4px 0}
+.done{display:flex;align-items:center;gap:10px;margin-top:12px;min-height:44px;font-weight:600;cursor:pointer}
+.done input{width:26px;height:26px;accent-color:var(--acc)}
+.rest{background:#ffffff22;border-radius:16px;padding:16px;margin-bottom:12px;font-weight:600}
+</style>
+<section class="pane" id="p0" aria-label="Aujourd'hui"><div class="in">
+ <div class="ph"><span class="kick">Aujourd'hui</span><button class="ib" type="button" id="thBtn" aria-label="Changer le thème"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.9 1.2-1.8l-.5-1c-.5-1 .2-2.2 1.3-2.2H17a4 4 0 0 0 4-4c0-5-4-9-9-9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10.5" cy="7" r="1"/><circle cx="15" cy="7.5" r="1"/></svg></button></div>
+ <h1 id="bigDate"></h1>
+ <div id="wkLbl"></div>
+ <div id="today"></div>
+</div></section>
+
+<style>
+.mnav{display:flex;align-items:center;gap:4px}
+.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+.mgrid .wd{font-size:13px;color:var(--mute);text-align:center}
+.dc{position:relative;aspect-ratio:1;border:0;border-radius:9px;background:var(--cell);font:600 15px Inter,sans-serif;cursor:pointer;padding:0;overflow:hidden;color:var(--ink)}
+.dc.f{color:#fff}.dc.pl{box-shadow:inset 0 0 0 2px light-dark(#c4c4c4,#4a4a4a)}.dc.td{outline:3px solid var(--acc);outline-offset:1px}
+.dc .mk{position:absolute;right:4px;top:4px;display:flex;gap:2px}.dc .mk i{width:8px;height:8px;border-radius:50%;border:1px solid #fff}
+.dc .x{position:absolute;inset:0;display:grid;place-items:center;font-size:28px;font-weight:400;color:var(--ink);background:light-dark(#ffffffaa,#000000aa)}
+.dc .nt{position:absolute;left:5px;bottom:2px;font-size:13px;line-height:1}
+#legend{display:flex;flex-wrap:wrap;gap:6px 14px;margin:14px 0 6px;font-size:14px}
+#legend span{display:inline-flex;align-items:center;gap:6px}#legend i{width:14px;height:14px;border-radius:4px;display:inline-block}#legend i.m{border-radius:50%}
+#mSum{color:var(--mute);font-size:14px}
+</style>
+<section class="pane" id="p1" aria-label="Mois"><div class="in">
+ <div class="ph"><h2 id="mTitle"></h2><div class="mnav"><button class="ib" type="button" id="mPrev" aria-label="Mois précédent"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib" type="button" id="mNext" aria-label="Mois suivant"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
+ <div class="mgrid" id="mgrid"></div>
+ <div id="legend"></div>
+ <div id="mSum"></div>
+</div></section>
+
+<style>
+#wkInfo{font-weight:600;font-size:15px}
+.bar{height:8px;background:var(--line);border-radius:99px;overflow:hidden;margin:8px 0 4px}.bar i{display:block;height:100%;background:var(--acc)}
+.day{display:grid;grid-template-columns:52px minmax(0,1fr) 44px;gap:10px;align-items:start;padding:12px 0;border-top:1px solid var(--line)}
+.day .dt{font-family:Oswald,sans-serif;font-size:14px;line-height:1.2;text-align:center}
+.day .dt b{display:block;font-size:24px}
+.day h3{font-size:17px;font-family:Inter,sans-serif;font-weight:600;margin:2px 0}
+.day details summary{cursor:pointer;color:var(--mute);font-size:14px;min-height:28px}
+.day ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+.day input{width:26px;height:26px;margin:8px;accent-color:var(--acc)}
+.day.ok h3{text-decoration:line-through;opacity:.55}
+.day.now{background:var(--soft);border-radius:10px;padding-inline:8px}
+.meta{font-size:13px;color:var(--mute)}
+</style>
+<section class="pane" id="p2" aria-label="Semaine"><div class="in">
+ <div class="ph"><h2 id="wTitle"></h2><div class="mnav"><button class="ib" type="button" id="wPrev" aria-label="Semaine précédente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M15 5l-7 7 7 7"/></svg></button><button class="ib" type="button" id="wNext" aria-label="Semaine suivante"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M9 5l7 7-7 7"/></svg></button></div></div>
  <div id="wkInfo"></div><div class="bar"><i id="wkBar"></i></div>
  <div id="days"></div>
 </div></section>
 
 <style>
-#cal h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:6px}
-#mchips{margin:8px 0 14px}
-.mgrid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-width:480px}
-.mgrid .wd{font-size:13px;color:var(--mute);text-align:center}
-.dc{position:relative;aspect-ratio:1;border:0;border-radius:8px;background:light-dark(#e6e6e6,#2a2a2a);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer;padding:0;overflow:hidden}
-.dc.f{color:#fff}.dc.pl{box-shadow:inset 0 0 0 2px light-dark(#c4c4c4,#444)}.dc.td{outline:3px solid var(--test);outline-offset:1px}
-.dc .mk{position:absolute;right:4px;top:4px;display:flex;gap:2px}.dc .mk i{width:8px;height:8px;border-radius:50%;border:1px solid #fff}
-.dc .x{position:absolute;inset:0;display:grid;place-items:center;font-size:26px;font-weight:400;color:var(--ink);background:light-dark(#ffffffaa,#000000aa)}
-.dc .nt{position:absolute;left:5px;bottom:2px;font-size:13px;line-height:1}
-#legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin:16px 0 4px;font-size:14px}
-#legend span{display:inline-flex;align-items:center;gap:6px}#legend i{width:14px;height:14px;border-radius:4px;display:inline-block}#legend i.m{border-radius:50%}
-.yr{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:14px;margin-top:22px}
-.ym{display:block;align-self:start;cursor:pointer;background:none;border:0;padding:0;text-align:left;color:var(--ink);font:600 14px Inter,sans-serif}
-.ym div{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-top:4px}.ym b{aspect-ratio:1;border-radius:2px;background:light-dark(#e6e6e6,#2a2a2a)}
-#stats{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:10px;color:var(--mute);font-size:14px}#stats b{color:var(--ink);font-size:18px;font-family:Oswald,sans-serif}
-.bk{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:26px;padding-top:18px;border-top:1px solid var(--line)}
-.btn{min-height:44px;padding:0 18px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer;display:inline-flex;align-items:center}
-.btn.p{background:var(--red);border-color:var(--red);color:#fff}
-#bkMsg{font-size:14px;color:var(--mute)}#bkMsg.warn{color:var(--red);font-weight:600}
-dialog{border:0;border-radius:16px;padding:20px;width:min(440px,calc(100vw - 32px));background:var(--bg);color:var(--ink)}
+.yr{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px 8px}
+.ym{display:block;align-self:start;cursor:pointer;background:none;border:0;padding:0;text-align:left;font:600 13px Inter,sans-serif;color:var(--ink)}
+.ym div{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;margin-top:3px}.ym b{aspect-ratio:1;border-radius:2px;background:var(--cell)}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:20px 0 6px}
+.kpi{background:var(--soft);border-radius:12px;padding:12px}
+.kpi b{display:block;font-family:Oswald,sans-serif;font-size:32px;line-height:1.1}
+.kpi span{font-size:13px;color:var(--mute)}
+.ch{margin-top:18px}.ch h3{font-size:19px;margin-bottom:8px}
+.hb{display:grid;grid-template-columns:90px minmax(0,1fr) 32px;gap:8px;align-items:center;font-size:14px;margin:6px 0}
+.hb .t{height:14px;background:var(--soft);border-radius:99px;overflow:hidden}.hb .t i{display:block;height:100%;border-radius:99px}
+.hb em{font-style:normal;font-weight:600;text-align:right}
+.vb{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;align-items:end;height:120px}
+.vb div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;align-items:stretch}
+.vb i{display:block;background:var(--acc);border-radius:4px 4px 0 0;min-height:2px}
+.vbl{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:4px;font-size:13px;color:var(--mute);text-align:center;margin-top:4px}
+.wk{display:grid;grid-template-columns:repeat(26,minmax(0,1fr));gap:3px}.wk i{aspect-ratio:1;border-radius:2px;background:var(--cell)}
+.wk i.y{background:var(--acc)}.wk i.h{background:color-mix(in srgb,var(--acc) 40%,var(--cell))}
+.note{font-size:13px;color:var(--mute);margin-top:6px}
+</style>
+<section class="pane" id="p3" aria-label="Année"><div class="in">
+ <div class="ph"><h2>Mon année</h2></div>
+ <div class="yr" id="yr"></div>
+ <div class="kpis" id="kpis"></div>
+ <div class="ch"><h3>Boxe : semaines à 3 séances</h3><div class="wk" id="wkBoxe"></div><div class="note">Une case par semaine de 2027 · plein = 3 boxes, clair = 1 ou 2</div></div>
+ <div class="ch"><h3>Par activité</h3><div id="byAct"></div></div>
+ <div class="ch"><h3>Jours actifs par mois</h3><div class="vb" id="byMonth"></div><div class="vbl"><span>J</span><span>F</span><span>M</span><span>A</span><span>M</span><span>J</span><span>J</span><span>A</span><span>S</span><span>O</span><span>N</span><span>D</span></div></div>
+</div></section>
+
+<style>
+.tl{display:flex;border-radius:10px;overflow:hidden;height:48px;position:relative;margin-top:6px}
+.tl div{display:flex;align-items:center;justify-content:center;color:#fff;font-family:Oswald,sans-serif;font-size:17px}
+.tl .q1{background:var(--acc)}.tl .q2{background:color-mix(in srgb,var(--acc) 70%,#000)}.tl .q3{background:#3a3a3a}.tl .q4{background:#141414}
+.trail{position:absolute;top:-4px;bottom:-4px;width:3px;background:#f0b400;left:46.2%}
+.tlx{position:relative;height:22px;font-size:13px;color:var(--mute)}.tlx span{position:absolute;left:46.2%;transform:translateX(-50%);white-space:nowrap}
+.qs{display:grid;gap:10px;margin-top:8px}
+.q{background:var(--soft);border-radius:12px;padding:12px 14px}
+.q summary{cursor:pointer;display:flex;justify-content:space-between;gap:8px;align-items:baseline;min-height:32px}
+.q summary b{font-family:Oswald,sans-serif;font-size:20px;font-weight:600}.q summary span{font-size:13px;color:var(--mute)}
+.q p{margin:6px 0 4px;font-size:15px;color:var(--mute)}
+.goal{display:grid;grid-template-columns:minmax(0,1fr) 110px;gap:10px;align-items:center;padding:8px 0;border-top:1px solid var(--line)}
+.goal b{font-weight:600;font-size:15px}.goal small{display:block;color:var(--mute);font-size:13px}
+.goal input{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg)}
+.acts2{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+</style>
+<section class="pane" id="p4" aria-label="Plan"><div class="in">
+ <div class="ph"><h2>Le plan 2027</h2></div>
+ <div class="tl" aria-hidden="true"><div class="q1" style="flex:12">T1</div><div class="q2" style="flex:12">T2</div><div class="q3" style="flex:14">T3</div><div class="q4" style="flex:14">T4</div><i class="trail"></i></div>
+ <div class="tlx"><span>Trail · 19-20 juin</span></div>
+ <p class="lead">Touche un trimestre pour voir son contenu et ses tests.</p>
+ <div class="qs" id="qs"></div>
+ <div class="acts2"><a class="btn" href="Entrainement-2027-T1.ics">Ajouter le T1 à mon calendrier</a></div>
+</div></section>
+</main>
+
+<nav id="nav" aria-label="Onglets">
+ <button type="button" data-t="0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M5 19l1.5-1.5M17.5 6.5L19 5"/></svg>Jour</button>
+ <button type="button" data-t="1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Mois</button>
+ <button type="button" data-t="2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 6h13M8 12h13M8 18h13M3 6h1M3 12h1M3 18h1"/></svg>Semaine</button>
+ <button type="button" data-t="3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Année</button>
+ <button type="button" data-t="4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3z"/><path d="M9 3v15M15 6v15"/></svg>Plan</button>
+</nav>
+
+<style>
+dialog{border:0;border-radius:16px;padding:20px;width:min(440px,calc(100vw - 32px));max-height:calc(100% - 32px);overflow-y:auto;background:var(--bg);color:var(--ink)}
 dialog::backdrop{background:#0008}
 dialog h3{font-size:26px;margin-bottom:12px}
+dialog label.l{display:block;font-size:14px;color:var(--mute);margin:16px 0 6px}
 .acts{display:flex;flex-wrap:wrap;gap:8px}
-.ac{min-height:44px;padding:0 14px;border-radius:99px;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.ac{min-height:44px;padding:0 14px;border-radius:99px;border:2px solid var(--line);background:var(--bg);font-weight:600;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
 .ac i{width:12px;height:12px;border-radius:3px}.ac i.m{border-radius:50%}
 .ac[aria-pressed=true]{border-color:var(--ink);background:var(--soft)}
-.ac.miss[aria-pressed=true]{border-color:var(--red);color:var(--red)}
-dialog textarea,dialog input[type=text]{width:100%;font-family:inherit;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--bg);color:var(--ink)}
-dialog label{display:block;font-size:14px;color:var(--mute);margin:14px 0 6px}
+.ac.miss[aria-pressed=true]{border-color:#d7263d;color:#d7263d}
+dialog textarea,dialog input[type=text]{width:100%;border:1px solid var(--line);border-radius:8px;padding:10px;background:var(--bg)}
 .nw{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.nw input[type=text]{flex:1 1 140px;min-height:44px}
-.nw input[type=color]{width:48px;height:44px;border:0;padding:0;background:none}
-.nw select{min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);padding:0 8px}
+input[type=color]{width:48px;height:44px;border:0;padding:0;background:none;cursor:pointer}
+.nw select{min-height:44px;border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:0 8px}
 .row{display:flex;gap:10px;justify-content:space-between;flex-wrap:wrap;margin-top:18px}
+.sw{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.sw button{width:44px;height:44px;border-radius:50%;border:3px solid transparent;cursor:pointer}
+.sw button[aria-pressed=true]{border-color:var(--ink)}
+.tg{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;cursor:pointer}.tg input{width:24px;height:24px;accent-color:var(--acc)}
+#bkMsg{font-size:14px;color:var(--mute);margin-top:8px}#bkMsg.warn{color:#d7263d;font-weight:600}
 </style>
-<section id="cal" class="band"><div class="wrap">
- <h2>Mon année</h2>
- <p class="lead">Touche un jour pour le remplir. Les séances que tu coches dans le programme s'y ajoutent toutes seules. Un contour gris = séance prévue.</p>
- <div class="scroll" id="mchips" role="group" aria-label="Mois"></div>
- <div class="mgrid" id="mgrid"></div>
- <div id="legend"></div>
- <div id="stats"></div>
- <div class="yr" id="yr"></div>
- <div class="bk">
-  <button class="btn p" id="bkBtn" type="button">Sauvegarder mes données</button>
-  <label class="btn" for="rsIn">Restaurer</label><input id="rsIn" type="file" accept=".json,application/json" hidden>
-  <span id="bkMsg"></span>
- </div>
-</div></section>
 <dialog id="dlg">
  <h3 id="dT"></h3>
  <div class="acts" id="dActs"></div>
- <label for="dNote">Note</label><textarea id="dNote" rows="2" placeholder="Ex. 45' de kayak, bonnes sensations"></textarea>
- <label>Nouvelle activité</label>
+ <label class="l" for="dNote">Note</label><textarea id="dNote" rows="2" placeholder="Ex. 45' de kayak, bonnes sensations"></textarea>
+ <label class="l" for="nN">Nouvelle activité</label>
  <div class="nw"><input id="nN" type="text" placeholder="Kayak, vélo, rando…"><input id="nC" type="color" value="#0f9d8a" aria-label="Couleur"><select id="nK" aria-label="Affichage"><option value="fill">Case colorée</option><option value="mark">Pastille</option></select><button class="btn" id="nAdd" type="button">Ajouter</button></div>
  <div class="row"><button class="btn" id="dClr" type="button">Vider le jour</button><button class="btn p" id="dOk" type="button">OK</button></div>
 </dialog>
-
-<style>
-#year{background:var(--soft)}
-#year h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:16px}
-.tl{display:flex;border-radius:10px;overflow:hidden;height:56px;position:relative}
-.tl div{display:flex;align-items:center;justify-content:center;color:#fff;font-family:Oswald,sans-serif;font-size:18px}
-.tl .q1{background:#d7263d}.tl .q2{background:#9e1b2c}.tl .q3{background:#3a3a3a}.tl .q4{background:#141414}
-.trail{position:absolute;top:-4px;bottom:-4px;width:3px;background:var(--test)}
-.tlx{position:relative;height:24px;font-size:13px;color:var(--mute)}
-.tlx span{position:absolute;transform:translateX(-50%);white-space:nowrap}
-.qs{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:20px}
-.q h3{font-size:22px;margin-bottom:4px}.q p{margin:0;color:var(--mute);font-size:15px}
-.q .d{font-weight:600;color:var(--ink);font-size:14px;margin-bottom:4px}
-</style>
-<section id="year" class="band"><div class="wrap">
- <h2>L'année en quatre blocs</h2>
- <div class="tl" aria-hidden="true"><div class="q1" style="flex:12">T1</div><div class="q2" style="flex:12">T2</div><div class="q3" style="flex:14">T3</div><div class="q4" style="flex:14">T4</div><i class="trail" style="left:46.2%"></i></div>
- <div class="tlx"><span style="left:46.2%">Trail · 19-20 juin</span></div>
- <div class="qs">
-  <div class="q"><div class="d">4 janv. → 28 mars</div><h3>T1 · Fondations</h3><p>Base de course progressive, côtes sur tapis, tractions lestées, full body au poids du corps.</p></div>
-  <div class="q"><div class="d">29 mars → 20 juin</div><h3>T2 · Spécifique trail</h3><p>Sortie longue jusqu'à 20-22 km, D+ jusqu'à 700-800 m sur tapis, footing du vendredi obligatoire, affûtage 2 semaines, sparring léger dès mi-mai.</p></div>
-  <div class="q"><div class="d">21 juin → 26 sept.</div><h3>T3 · Force</h3><p>2 semaines de récupération, puis force max : tractions lestées, squat, soulevé de terre, développé couché, progressions muscle-up. 1 footing d'entretien.</p></div>
-  <div class="q"><div class="d">27 sept. → fin déc.</div><h3>T4 · Physique</h3><p>Volume musculaire et définition à ~74 kg, maintien de la force, tests finaux la dernière semaine.</p></div>
- </div>
-</div></section>
-
-<style>
-#tests h2{font-size:clamp(28px,4.5vw,40px);margin-bottom:6px}
-.tq{margin-top:22px}.tq h3{font-size:22px;margin-bottom:8px}
-.goal{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:12px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}
-.goal b{font-weight:600}.goal small{display:block;color:var(--mute);font-size:13px}
-.goal input,#wIn{width:100%;min-height:44px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--bg);color:var(--ink)}
-#wRow{display:flex;gap:10px;margin:8px 0 14px}#wRow input{max-width:160px}
-#wRow button{min-height:44px;padding:0 18px;border:0;border-radius:8px;background:var(--red);color:#fff;font-weight:600;cursor:pointer}
-#wList{display:flex;flex-wrap:wrap;gap:8px;font-size:14px;color:var(--mute)}
-#wList span{background:var(--soft);padding:4px 10px;border-radius:99px}
-#wBig{font-family:Oswald,sans-serif;font-size:44px;line-height:1}
-</style>
-<section id="tests" class="band"><div class="wrap">
- <h2>Tests et objectifs</h2>
- <p class="lead">Un test en fin de chaque trimestre. Note ton résultat dans la case : il reste enregistré sur ce téléphone.</p>
- <div id="goals"></div>
- <div class="tq"><h3>Poids — cible ~74 kg en fin d'année</h3>
-  <div id="wBig">—</div>
-  <div id="wRow"><input id="wIn" type="number" step="0.1" inputmode="decimal" placeholder="kg" aria-label="Poids du jour en kg"><button id="wAdd" type="button">Ajouter</button></div>
-  <div id="wList"></div></div>
-</div></section>
-
-<style>
-#notes{border-top:1px solid var(--line)}#notes h2{font-size:28px;margin-bottom:10px}#notes ul{padding-left:20px;margin:0}#notes li{margin:6px 0}
-</style>
-<section id="notes" class="band"><div class="wrap">
- <h2>Règles du coach</h2>
- <ul>
-  <li>Sortie longue et footings : allure conversation. Si tu ne peux pas parler, tu ralentis.</li>
-  <li>Mercredi : toujours la même séance en T1 et T2, seules les charges et les reps montent. Tractions lestées avec un haltère entre les pieds ou une ceinture. Si la dernière rep d’une série casse, tu gardes la même charge la semaine suivante.</li>
-  <li>Le vendredi est la soupape jusqu'en S8 : fatigue, mauvais sommeil, boulot chargé → tu sautes.</li>
-  <li>Douleur articulaire au-dessus de 3/10 en courant → tu arrêtes la séance et tu vas voir un kiné.</li>
-  <li>Une séance ratée ne se rattrape pas. On reprend le plan là où il en est.</li>
- </ul>
-</div></section>
+<dialog id="set">
+ <h3>Réglages</h3>
+ <label class="l">Couleur du thème</label>
+ <div class="sw" id="sw"></div>
+ <label class="l">Sons</label>
+ <label class="tg"><input type="checkbox" id="snd"> Petits sons quand je coche ou remplis un jour</label>
+ <label class="l">Mes données</label>
+ <div class="sw"><button class="btn p" id="bkBtn" type="button" style="width:auto;border-radius:10px">Sauvegarder</button><label class="btn" for="rsIn">Restaurer</label><input id="rsIn" type="file" accept=".json,application/json" hidden></div>
+ <div id="bkMsg"></div>
+ <div class="row"><span></span><button class="btn p" id="setOk" type="button">OK</button></div>
+</dialog>
 
 <script>
 {
-const S = [{"w": 1, "d": "2027-01-04", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 1, "d": "2027-01-05", "s": "12:30", "e": "13:15", "k": "run", "t": "Côtes tapis — 6 × 2' à 8 %", "x": ["10' footing plat très facile", "6 × 2' à 8 % d'inclinaison, course lente (ou marche rapide si le souffle monte trop)", "Récup 2' à plat en marchant", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 1, "d": "2027-01-06", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +10 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +10 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 15 / 12 reps — repos 1'", "3. Squats : 3 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 3 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 1, "d": "2027-01-07", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 1, "d": "2027-01-08", "s": "12:30", "e": "13:00", "k": "run", "t": "Footing facile 30'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 1, "d": "2027-01-09", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 1, "d": "2027-01-10", "s": "10:00", "e": "11:00", "k": "run", "t": "Sortie longue 8 km", "x": ["8 km en endurance fondamentale (~6:45-7:15/km). Tu dois pouvoir parler en phrases complètes."]}, {"w": 2, "d": "2027-01-11", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 2, "d": "2027-01-12", "s": "12:30", "e": "13:15", "k": "run", "t": "Côtes tapis — 7 × 2' à 8 %", "x": ["10' footing plat", "7 × 2' à 8 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 2, "d": "2027-01-13", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +10 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +10 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 15 / 12 reps — repos 1'", "3. Squats : 3 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 3 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 2, "d": "2027-01-14", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 2, "d": "2027-01-15", "s": "12:30", "e": "13:05", "k": "run", "t": "Footing facile 35'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 2, "d": "2027-01-16", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 2, "d": "2027-01-17", "s": "10:00", "e": "11:05", "k": "run", "t": "Sortie longue 9 km", "x": ["9 km en endurance fondamentale. Allure conversation."]}, {"w": 3, "d": "2027-01-18", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 3, "d": "2027-01-19", "s": "12:30", "e": "13:20", "k": "run", "t": "Côtes tapis — 8 × 2' à 10 %", "x": ["10' footing plat", "8 × 2' à 10 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 3, "d": "2027-01-20", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +12,5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +12,5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 16 / 13 reps — repos 1'", "3. Squats : 3 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 3 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 3, "d": "2027-01-21", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 3, "d": "2027-01-22", "s": "12:30", "e": "13:05", "k": "run", "t": "Footing facile 35'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 3, "d": "2027-01-23", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 3, "d": "2027-01-24", "s": "10:00", "e": "11:15", "k": "run", "t": "Sortie longue 10 km", "x": ["10 km en endurance fondamentale. Boucle plate et tranquille."]}, {"w": 4, "d": "2027-01-25", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 4, "d": "2027-01-26", "s": "12:30", "e": "13:05", "k": "run", "t": "Côtes tapis allégé — 5 × 2' à 8 %", "x": ["10' footing", "5 × 2' à 8 %, récup 2'", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 4, "d": "2027-01-27", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 4 séries en alternant pronation / supination, 5 reps à +5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 12 / 10 reps — repos 1'", "3. Squats : 2 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 2 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 4, "d": "2027-01-28", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 4, "d": "2027-01-30", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 4, "d": "2027-01-31", "s": "10:00", "e": "11:00", "k": "run", "t": "Sortie longue 8 km (semaine allégée)", "x": ["8 km très facile. On récupère."]}, {"w": 5, "d": "2027-02-01", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 5, "d": "2027-02-02", "s": "12:30", "e": "13:20", "k": "run", "t": "Côtes tapis — 5 × 4' à 8 %", "x": ["10' footing", "5 × 4' à 8 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 5, "d": "2027-02-03", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +12,5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +12,5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 18 / 15 reps — repos 1'", "3. Squats : 3 × 15 tempo (3'' de descente) — repos 1'", "4. Esquives et jambes, 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 50'' + planche latérale 35'' par côté — repos 30''"]}, {"w": 5, "d": "2027-02-04", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 5, "d": "2027-02-05", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 5, "d": "2027-02-06", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 5, "d": "2027-02-07", "s": "10:00", "e": "11:20", "k": "run", "t": "Sortie longue 11 km", "x": ["11 km en endurance fondamentale."]}, {"w": 6, "d": "2027-02-08", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 6, "d": "2027-02-09", "s": "12:30", "e": "13:25", "k": "run", "t": "Côtes tapis — 6 × 4' à 10 %", "x": ["10' footing", "6 × 4' à 10 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 6, "d": "2027-02-10", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +15 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +15 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 18 / 15 reps — repos 1'", "3. Squats : 3 × 15 tempo (3'' de descente) — repos 1'", "4. Esquives et jambes, 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 50'' + planche latérale 35'' par côté — repos 30''"]}, {"w": 6, "d": "2027-02-11", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 6, "d": "2027-02-12", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 6, "d": "2027-02-13", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 6, "d": "2027-02-14", "s": "10:00", "e": "11:25", "k": "run", "t": "Sortie longue 12 km", "x": ["12 km en endurance fondamentale. Emporte de l'eau."]}, {"w": 7, "d": "2027-02-15", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 7, "d": "2027-02-16", "s": "12:30", "e": "13:25", "k": "run", "t": "Côtes tapis — 3 × 8' à 10 %", "x": ["10' footing", "3 × 8' à 10 % (course lente / marche rapide active), récup 3' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 7, "d": "2027-02-17", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +15 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +15 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 20 / 16 reps — repos 1'", "3. Squats : 3 × 15 tempo (3'' de descente) — repos 1'", "4. Esquives et jambes, 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 50'' + planche latérale 35'' par côté — repos 30''"]}, {"w": 7, "d": "2027-02-18", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 7, "d": "2027-02-19", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 7, "d": "2027-02-20", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 7, "d": "2027-02-21", "s": "10:00", "e": "11:35", "k": "run", "t": "Sortie longue 13 km", "x": ["13 km en endurance fondamentale. Teste une boisson / un gel à mi-parcours."]}, {"w": 8, "d": "2027-02-22", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 8, "d": "2027-02-23", "s": "12:30", "e": "13:10", "k": "run", "t": "Côtes tapis allégé — 4 × 4' à 8 %", "x": ["10' footing", "4 × 4' à 8 %, récup 2'", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 8, "d": "2027-02-24", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 4 séries en alternant pronation / supination, 5 reps à +5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 12 / 10 reps — repos 1'", "3. Squats : 2 × 15 tempo — repos 1'", "4. Esquives et jambes, 2 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 8, "d": "2027-02-25", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 8, "d": "2027-02-27", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 8, "d": "2027-02-28", "s": "10:00", "e": "11:10", "k": "run", "t": "Sortie longue 10 km (semaine allégée)", "x": ["10 km très facile."]}, {"w": 9, "d": "2027-03-01", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 9, "d": "2027-03-02", "s": "12:30", "e": "13:25", "k": "run", "t": "Tempo — 3 × 8' allure semi", "x": ["15' footing", "3 × 8' à ~6:00/km (allure semi, 'confortablement dur'), récup 2' trot", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 9, "d": "2027-03-03", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +17,5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 4 reps à +17,5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 20 / 18 reps — repos 1'", "3. Squats : 3 × 12 goblet squat (haltère contre la poitrine) — repos 1'", "4. Esquives et jambes, 4 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''"]}, {"w": 9, "d": "2027-03-04", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 9, "d": "2027-03-05", "s": "12:30", "e": "13:15", "k": "run", "t": "Footing facile 45'", "x": ["Allure conversation, terrain plat.", "Obligatoire à partir de S9 : c'est du volume utile pour le trail."]}, {"w": 9, "d": "2027-03-06", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 9, "d": "2027-03-07", "s": "10:00", "e": "11:40", "k": "run", "t": "Sortie longue 14 km", "x": ["14 km en endurance fondamentale. Finis les 2 derniers km un peu plus vite si tu te sens bien."]}, {"w": 10, "d": "2027-03-08", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 10, "d": "2027-03-09", "s": "12:30", "e": "13:25", "k": "run", "t": "Montée continue — 30' à 12 %", "x": ["10' footing plat", "30' marche rapide / course lente à 12 % sans t'arrêter (≈ 300 m D+)", "10' footing plat facile", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 10, "d": "2027-03-10", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +20 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 4 reps à +20 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 22 / 18 reps — repos 1'", "3. Squats : 3 × 12 goblet squat — repos 1'", "4. Esquives et jambes, 4 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''"]}, {"w": 10, "d": "2027-03-11", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 10, "d": "2027-03-12", "s": "12:30", "e": "13:15", "k": "run", "t": "Footing facile 45'", "x": ["Allure conversation, terrain plat.", "Obligatoire à partir de S9 : c'est du volume utile pour le trail."]}, {"w": 10, "d": "2027-03-13", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 10, "d": "2027-03-14", "s": "10:00", "e": "11:50", "k": "run", "t": "Sortie longue 15 km", "x": ["15 km en endurance fondamentale. C'est la plus longue du trimestre."]}, {"w": 11, "d": "2027-03-15", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 11, "d": "2027-03-16", "s": "12:30", "e": "13:20", "k": "run", "t": "Tempo — 2 × 12' allure semi", "x": ["15' footing", "2 × 12' à ~6:00/km, récup 3' trot", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 11, "d": "2027-03-17", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +20 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 4 reps à +20 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 22 / 20 reps — repos 1'", "3. Squats : 3 × 12 goblet squat — repos 1'", "4. Esquives et jambes, 4 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''"]}, {"w": 11, "d": "2027-03-18", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 11, "d": "2027-03-19", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Obligatoire à partir de S9 : c'est du volume utile pour le trail."]}, {"w": 11, "d": "2027-03-20", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 11, "d": "2027-03-21", "s": "10:00", "e": "11:40", "k": "run", "t": "Sortie longue 12 km + 15' tapis 12 %", "x": ["12 km facile, puis 15' de marche rapide à 12 % sur tapis (si tu passes à la salle). Sinon 13 km."]}, {"w": 12, "d": "2027-03-22", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours.", "Le matin : pesée à jeun, note-la dans la page."]}, {"w": 12, "d": "2027-03-23", "s": "12:30", "e": "13:05", "k": "run", "t": "Footing + 4 accélérations", "x": ["30' footing facile", "4 × 20'' accélérations progressives, récup 1'", "Rien de plus : test dimanche", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 12, "d": "2027-03-24", "s": "12:30", "e": "13:15", "k": "test", "t": "TEST force fin T1", "x": ["Échauffement complet 10' + 2 séries de 3 tractions faciles", "1. Max tractions pronation strictes au poids du corps — objectif ≥ 12", "Repos 5'", "2. Max tractions pronation à +15 kg — objectif ≥ 5", "Repos 5'", "3. Max pompes strictes d'affilée — objectif ≥ 40", "Note tout dans la page (section Tests)"]}, {"w": 12, "d": "2027-03-25", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 12, "d": "2027-03-27", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 12, "d": "2027-03-28", "s": "10:00", "e": "11:30", "k": "test", "t": "TEST — 10 km chrono", "x": ["Échauffement 15' + 3 accélérations. 10 km sur boucle plate, à fond mais régulier. Objectif T1 : moins de 58'00. Note ton temps dans la page."]}];
+const S = [{"w": 1, "d": "2027-01-04", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 1, "d": "2027-01-05", "s": "12:30", "e": "13:15", "k": "run", "t": "Côtes tapis — 6 × 2' à 8 %", "x": ["10' footing plat très facile", "6 × 2' à 8 % d'inclinaison, course lente (ou marche rapide si le souffle monte trop)", "Récup 2' à plat en marchant", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 1, "d": "2027-01-06", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +10 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +10 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 15 / 12 reps — repos 1'", "3. Squats : 3 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 3 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 1, "d": "2027-01-07", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 1, "d": "2027-01-08", "s": "12:30", "e": "13:00", "k": "run", "t": "Footing facile 30'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 1, "d": "2027-01-09", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 1, "d": "2027-01-10", "s": "10:00", "e": "11:00", "k": "run", "t": "Sortie longue 8 km", "x": ["8 km en endurance fondamentale (~6:45-7:15/km). Tu dois pouvoir parler en phrases complètes."]}, {"w": 2, "d": "2027-01-11", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 2, "d": "2027-01-12", "s": "12:30", "e": "13:15", "k": "run", "t": "Côtes tapis — 7 × 2' à 8 %", "x": ["10' footing plat", "7 × 2' à 8 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 2, "d": "2027-01-13", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +10 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +10 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 15 / 12 reps — repos 1'", "3. Squats : 3 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 3 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 2, "d": "2027-01-14", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 2, "d": "2027-01-15", "s": "12:30", "e": "13:05", "k": "run", "t": "Footing facile 35'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 2, "d": "2027-01-16", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 2, "d": "2027-01-17", "s": "10:00", "e": "11:05", "k": "run", "t": "Sortie longue 9 km", "x": ["9 km en endurance fondamentale. Allure conversation."]}, {"w": 3, "d": "2027-01-18", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 3, "d": "2027-01-19", "s": "12:30", "e": "13:20", "k": "run", "t": "Côtes tapis — 8 × 2' à 10 %", "x": ["10' footing plat", "8 × 2' à 10 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 3, "d": "2027-01-20", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +12,5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +12,5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 16 / 13 reps — repos 1'", "3. Squats : 3 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 3 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 3, "d": "2027-01-21", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 3, "d": "2027-01-22", "s": "12:30", "e": "13:05", "k": "run", "t": "Footing facile 35'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 3, "d": "2027-01-23", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 3, "d": "2027-01-24", "s": "10:00", "e": "11:15", "k": "run", "t": "Sortie longue 10 km", "x": ["10 km en endurance fondamentale. Boucle plate et tranquille."]}, {"w": 4, "d": "2027-01-25", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 4, "d": "2027-01-26", "s": "12:30", "e": "13:05", "k": "run", "t": "Côtes tapis allégé — 5 × 2' à 8 %", "x": ["10' footing", "5 × 2' à 8 %, récup 2'", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 4, "d": "2027-01-27", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 4 séries en alternant pronation / supination, 5 reps à +5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 12 / 10 reps — repos 1'", "3. Squats : 2 × 20 au poids du corps — repos 1'", "4. Esquives et jambes, 2 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 4, "d": "2027-01-28", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 4, "d": "2027-01-30", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 4, "d": "2027-01-31", "s": "10:00", "e": "11:00", "k": "run", "t": "Sortie longue 8 km (semaine allégée)", "x": ["8 km très facile. On récupère."]}, {"w": 5, "d": "2027-02-01", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 5, "d": "2027-02-02", "s": "12:30", "e": "13:20", "k": "run", "t": "Côtes tapis — 5 × 4' à 8 %", "x": ["10' footing", "5 × 4' à 8 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 5, "d": "2027-02-03", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +12,5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +12,5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 18 / 15 reps — repos 1'", "3. Squats : 3 × 15 tempo (3'' de descente) — repos 1'", "4. Esquives et jambes, 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 50'' + planche latérale 35'' par côté — repos 30''"]}, {"w": 5, "d": "2027-02-04", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 5, "d": "2027-02-05", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 5, "d": "2027-02-06", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 5, "d": "2027-02-07", "s": "10:00", "e": "11:20", "k": "run", "t": "Sortie longue 11 km", "x": ["11 km en endurance fondamentale."]}, {"w": 6, "d": "2027-02-08", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 6, "d": "2027-02-09", "s": "12:30", "e": "13:25", "k": "run", "t": "Côtes tapis — 6 × 4' à 10 %", "x": ["10' footing", "6 × 4' à 10 %, récup 2' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 6, "d": "2027-02-10", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +15 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +15 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 18 / 15 reps — repos 1'", "3. Squats : 3 × 15 tempo (3'' de descente) — repos 1'", "4. Esquives et jambes, 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 50'' + planche latérale 35'' par côté — repos 30''"]}, {"w": 6, "d": "2027-02-11", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 6, "d": "2027-02-12", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 6, "d": "2027-02-13", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 6, "d": "2027-02-14", "s": "10:00", "e": "11:25", "k": "run", "t": "Sortie longue 12 km", "x": ["12 km en endurance fondamentale. Emporte de l'eau."]}, {"w": 7, "d": "2027-02-15", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 7, "d": "2027-02-16", "s": "12:30", "e": "13:25", "k": "run", "t": "Côtes tapis — 3 × 8' à 10 %", "x": ["10' footing", "3 × 8' à 10 % (course lente / marche rapide active), récup 3' à plat", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 7, "d": "2027-02-17", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +15 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 5 reps à +15 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 20 / 16 reps — repos 1'", "3. Squats : 3 × 15 tempo (3'' de descente) — repos 1'", "4. Esquives et jambes, 3 × 2'30 (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 50'' + planche latérale 35'' par côté — repos 30''"]}, {"w": 7, "d": "2027-02-18", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 7, "d": "2027-02-19", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Soupape : si tu es cuit, tu sautes cette séance sans culpabiliser."]}, {"w": 7, "d": "2027-02-20", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 7, "d": "2027-02-21", "s": "10:00", "e": "11:35", "k": "run", "t": "Sortie longue 13 km", "x": ["13 km en endurance fondamentale. Teste une boisson / un gel à mi-parcours."]}, {"w": 8, "d": "2027-02-22", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 8, "d": "2027-02-23", "s": "12:30", "e": "13:10", "k": "run", "t": "Côtes tapis allégé — 4 × 4' à 8 %", "x": ["10' footing", "4 × 4' à 8 %, récup 2'", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 8, "d": "2027-02-24", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 4 séries en alternant pronation / supination, 5 reps à +5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 12 / 10 reps — repos 1'", "3. Squats : 2 × 15 tempo — repos 1'", "4. Esquives et jambes, 2 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 45'' + planche latérale 30'' par côté — repos 30''"]}, {"w": 8, "d": "2027-02-25", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 8, "d": "2027-02-27", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours. Semaine allégée : sparring léger, tu gardes du jus."]}, {"w": 8, "d": "2027-02-28", "s": "10:00", "e": "11:10", "k": "run", "t": "Sortie longue 10 km (semaine allégée)", "x": ["10 km très facile."]}, {"w": 9, "d": "2027-03-01", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 9, "d": "2027-03-02", "s": "12:30", "e": "13:25", "k": "run", "t": "Tempo — 3 × 8' allure semi", "x": ["15' footing", "3 × 8' à ~6:00/km (allure semi, 'confortablement dur'), récup 2' trot", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 9, "d": "2027-03-03", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +17,5 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 4 reps à +17,5 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 20 / 18 reps — repos 1'", "3. Squats : 3 × 12 goblet squat (haltère contre la poitrine) — repos 1'", "4. Esquives et jambes, 4 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''"]}, {"w": 9, "d": "2027-03-04", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 9, "d": "2027-03-05", "s": "12:30", "e": "13:15", "k": "run", "t": "Footing facile 45'", "x": ["Allure conversation, terrain plat.", "Obligatoire à partir de S9 : c'est du volume utile pour le trail."]}, {"w": 9, "d": "2027-03-06", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 9, "d": "2027-03-07", "s": "10:00", "e": "11:40", "k": "run", "t": "Sortie longue 14 km", "x": ["14 km en endurance fondamentale. Finis les 2 derniers km un peu plus vite si tu te sens bien."]}, {"w": 10, "d": "2027-03-08", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 10, "d": "2027-03-09", "s": "12:30", "e": "13:25", "k": "run", "t": "Montée continue — 30' à 12 %", "x": ["10' footing plat", "30' marche rapide / course lente à 12 % sans t'arrêter (≈ 300 m D+)", "10' footing plat facile", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 10, "d": "2027-03-10", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +20 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 4 reps à +20 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 22 / 18 reps — repos 1'", "3. Squats : 3 × 12 goblet squat — repos 1'", "4. Esquives et jambes, 4 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''"]}, {"w": 10, "d": "2027-03-11", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 10, "d": "2027-03-12", "s": "12:30", "e": "13:15", "k": "run", "t": "Footing facile 45'", "x": ["Allure conversation, terrain plat.", "Obligatoire à partir de S9 : c'est du volume utile pour le trail."]}, {"w": 10, "d": "2027-03-13", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 10, "d": "2027-03-14", "s": "10:00", "e": "11:50", "k": "run", "t": "Sortie longue 15 km", "x": ["15 km en endurance fondamentale. C'est la plus longue du trimestre."]}, {"w": 11, "d": "2027-03-15", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 11, "d": "2027-03-16", "s": "12:30", "e": "13:20", "k": "run", "t": "Tempo — 2 × 12' allure semi", "x": ["15' footing", "2 × 12' à ~6:00/km, récup 3' trot", "5' retour au calme", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 11, "d": "2027-03-17", "s": "12:30", "e": "13:15", "k": "force", "t": "Full body — tractions +20 kg", "x": ["Échauffement 6' : jumping jacks, rotations épaules et hanches, 5 tractions et 10 pompes faciles", "1. Tractions 6 séries en alternant pronation / supination, 4 reps à +20 kg — repos 2'", "2. Pompes 4 séries en alternant bras écartés / serrées (coudes collés au corps) : 22 / 20 reps — repos 1'", "3. Squats : 3 × 12 goblet squat — repos 1'", "4. Esquives et jambes, 4 × 2' (repos 30'') : round 1 esquives latérales gauche/droite + remise, round 2 rotations sous une corde tendue en fléchissant les genoux, rounds suivants shadow libre avec esquives", "5. Gainage 3 tours : planche 60'' + planche latérale 40'' par côté — repos 30''"]}, {"w": 11, "d": "2027-03-18", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 11, "d": "2027-03-19", "s": "12:30", "e": "13:10", "k": "run", "t": "Footing facile 40'", "x": ["Allure conversation, terrain plat.", "Obligatoire à partir de S9 : c'est du volume utile pour le trail."]}, {"w": 11, "d": "2027-03-20", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 11, "d": "2027-03-21", "s": "10:00", "e": "11:40", "k": "run", "t": "Sortie longue 12 km + 15' tapis 12 %", "x": ["12 km facile, puis 15' de marche rapide à 12 % sur tapis (si tu passes à la salle). Sinon 13 km."]}, {"w": 12, "d": "2027-03-22", "s": "19:30", "e": "21:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 12, "d": "2027-03-23", "s": "12:30", "e": "13:05", "k": "run", "t": "Footing + 4 accélérations", "x": ["30' footing facile", "4 × 20'' accélérations progressives, récup 1'", "Rien de plus : test dimanche", "Intensité contrôlée : tu sors de la boxe d'hier, pas de surrégime."]}, {"w": 12, "d": "2027-03-24", "s": "12:30", "e": "13:15", "k": "test", "t": "TEST force fin T1", "x": ["Échauffement complet 10' + 2 séries de 3 tractions faciles", "1. Max tractions pronation strictes au poids du corps — objectif ≥ 12", "Repos 5'", "2. Max tractions pronation à +15 kg — objectif ≥ 5", "Repos 5'", "3. Max pompes strictes d'affilée — objectif ≥ 40", "Note tout dans la page (section Tests)"]}, {"w": 12, "d": "2027-03-25", "s": "20:30", "e": "22:00", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 12, "d": "2027-03-27", "s": "12:00", "e": "13:30", "k": "boxe", "t": "Boxe", "x": ["Cours complet (cardio, technique, sparring). Bois pendant le cours."]}, {"w": 12, "d": "2027-03-28", "s": "10:00", "e": "11:30", "k": "test", "t": "TEST — 10 km chrono", "x": ["Échauffement 15' + 3 accélérations. 10 km sur boucle plate, à fond mais régulier. Objectif T1 : moins de 58'00. Note ton temps dans la page."]}];
+const ICO={
+ boxe:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><path d="M22 10h16c9 0 15 6 15 15v9c0 8-6 14-14 14H26c-7 0-12-5-12-12V24"/><path d="M14 24c0-5 3-8 8-8h6v12h-6c-5 0-8-2-8-4z"/><path d="M28 28c4 2 9 2 13 0"/><rect x="24" y="48" width="22" height="9" rx="2"/></svg>',
+ run:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><circle cx="38" cy="10" r="5"/><path d="M20 26l9-8 9 3 5 9 8 3"/><path d="M29 18l3 16-8 8-8 2"/><path d="M32 34l8 7-2 15"/></svg>',
+ force:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"><rect x="6" y="24" width="7" height="16" rx="2"/><rect x="13" y="18" width="8" height="28" rx="2"/><rect x="43" y="18" width="8" height="28" rx="2"/><rect x="51" y="24" width="7" height="16" rx="2"/><path d="M21 32h22"/></svg>',
+ test:'<svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"><circle cx="32" cy="32" r="24"/><circle cx="32" cy="32" r="14"/><circle cx="32" cy="32" r="4" fill="currentColor"/></svg>'};
 const GOALS = [
- {q:"T1 · fin mars (S12)", g:[["t1_10k","10 km chrono","Objectif : moins de 58'00"],["t1_trac","Tractions strictes max","Objectif : 12 ou plus"],["t1_lest","Tractions à +15 kg max","Objectif : 5 ou plus"],["t1_pomp","Pompes strictes max","Objectif : 40 ou plus"],["t1_long","Sortie longue la plus longue","Objectif : 15 km sans marcher"]]},
- {q:"T2 · trail 19-20 juin", g:[["t2_trail","Temps du trail 25 km / 1000 D+","Objectif : 3h30 ou moins, sans blessure"],["t2_long","Plus longue sortie de prépa","Objectif : 20-22 km avec D+"],["t2_trac","Tractions strictes max","Objectif : garder 12 ou plus"]]},
- {q:"T3 · fin septembre", g:[["t3_trac","Tractions strictes max","Objectif : 15"],["t3_lest","Tractions à +25 kg","Objectif : 3 reps"],["t3_mu","Muscle-up","Objectif : le premier"],["t3_sq","Squat","Objectif : 90 kg × 5"],["t3_dc","Développé couché","Objectif : 90 kg × 3"]]},
- {q:"T4 · fin décembre", g:[["t4_lest","Tractions à +30 kg","Objectif : 3 reps"],["t4_mu","Muscle-ups d'affilée","Objectif : 3"],["t4_dc","Développé couché","Objectif : 100 kg × 1"],["t4_sq","Squat","Objectif : 100 kg × 5"],["t4_sdt","Soulevé de terre","Objectif : 140 kg × 3"]]}
-];
+ {q:"T1",n:"Fondations",d:"4 janv. → 28 mars",p:"Base de course progressive, côtes sur tapis, séance fixe du mercredi : tractions, pompes, squats, esquives, gainage.",g:[["t1_10k","10 km chrono","Moins de 58'00"],["t1_trac","Tractions strictes max","12 ou plus"],["t1_lest","Tractions à +15 kg max","5 ou plus"],["t1_pomp","Pompes strictes max","40 ou plus"],["t1_long","Plus longue sortie","15 km sans marcher"]]},
+ {q:"T2",n:"Spécifique trail",d:"29 mars → 20 juin",p:"Sortie longue jusqu'à 20-22 km, D+ jusqu'à 700-800 m sur tapis, footing du vendredi obligatoire, affûtage 2 semaines, sparring léger dès mi-mai.",g:[["t2_trail","Trail 25 km / 1000 D+","3h30 ou moins, sans blessure"],["t2_long","Plus longue sortie de prépa","20-22 km avec D+"],["t2_trac","Tractions strictes max","Garder 12 ou plus"]]},
+ {q:"T3",n:"Force",d:"21 juin → 26 sept.",p:"2 semaines de récupération, puis force max : tractions lestées, squat, soulevé de terre, développé couché, progressions muscle-up. 1 footing d'entretien.",g:[["t3_trac","Tractions strictes max","15"],["t3_lest","Tractions à +25 kg","3 reps"],["t3_mu","Muscle-up","Le premier"],["t3_sq","Squat","90 kg × 5"],["t3_dc","Développé couché","90 kg × 3"]]},
+ {q:"T4",n:"Physique",d:"27 sept. → fin déc.",p:"Volume musculaire et définition, maintien de la force, tests finaux la dernière semaine.",g:[["t4_lest","Tractions à +30 kg","3 reps"],["t4_mu","Muscle-ups d'affilée","3"],["t4_dc","Développé couché","100 kg × 1"],["t4_sq","Squat","100 kg × 5"],["t4_sdt","Soulevé de terre","140 kg × 3"]]}];
+const THEMES=["#d7263d","#e85d04","#1f6feb","#0f7c86","#2d6a4f","#1d3557","#141414"];
 const KEY="plan2027";let st={};
 try{st=JSON.parse(localStorage.getItem(KEY)||"{}")}catch(e){}
-st.done=st.done||{};st.res=st.res||{};st.w=st.w||[];
+st.done=st.done||{};st.res=st.res||{};st.w=st.w||[];st.cal=st.cal||{};
+const DEF=[{id:"boxe",n:"Boxe",c:"#d7263d",k:"fill"},{id:"run",n:"Course",c:"#1f6feb",k:"fill"},{id:"force",n:"Muscu",c:"#f08c00",k:"fill"},{id:"stretch",n:"Étirements",c:"#1a9e5c",k:"mark"}];
+st.acts=st.acts||DEF.slice();if(st.snd===undefined)st.snd=true;
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(st))}catch(e){}};
+const $=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pd=s=>{const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)};
 const iso=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
 const now=new Date();const today=iso(now);
-const JOURS=["dim.","lun.","mar.","mer.","jeu.","ven.","sam."];
-const MOIS=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."];
+const JOURS=["dim.","lun.","mar.","mer.","jeu.","ven.","sam."],JL=["Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi"];
+const MOIS=["janv.","févr.","mars","avr.","mai","juin","juil.","août","sept.","oct.","nov.","déc."],MOISL=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
 const fmt=s=>{const d=pd(s);return JOURS[d.getDay()]+" "+d.getDate()+" "+MOIS[d.getMonth()]};
 const LBL={boxe:"Boxe",run:"Course",force:"Full body",test:"Test"};
-const id=o=>o.d+"_"+o.k+"_"+o.s;
-S.forEach(o=>o.id=id(o));
-
-// hero
-document.getElementById("todayLbl").textContent=JOURS[now.getDay()]+" "+now.getDate()+" "+MOIS[now.getMonth()]+" "+now.getFullYear();
-const todays=S.filter(o=>o.d===today);
-const upcoming=S.filter(o=>o.d>today);
-const sub=document.getElementById("heroSub");
-let show=todays;
-if(todays.length){const w=todays[0].w;sub.textContent="Séance du jour · semaine "+w+(w==4||w==8?" (allégée)":"")}
-else if(upcoming.length){show=[upcoming[0]];sub.textContent=(today<S[0].d?"Début du plan lundi 4 janvier. Première séance :":"Repos aujourd'hui. Prochaine séance :")}
-else{sub.textContent="Trimestre 1 terminé. Le plan du T2 arrive."}
-const card=o=>`<div class="card"><span class="tag k-${o.k}">${LBL[o.k]}</span><div class="meta">${esc(fmt(o.d))} · ${esc(o.s)}–${esc(o.e)}</div><h2>${esc(o.t)}</h2><ul>${o.x.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul><label class="done"><input type="checkbox" data-id="${o.id}" ${st.done[o.id]?"checked":""}> Séance faite</label></div>`;
-const drawHero=()=>{document.getElementById("today").innerHTML=show.map(card).join("")};
-
-// weeks
-const wks=document.getElementById("wks");
-let cw=Math.max(1,Math.min(12,(S.find(o=>o.d>=today)||S[S.length-1]).w));
-const drawWeeks=()=>{wks.innerHTML=Array.from({length:12},(_,i)=>i+1).map(w=>`<button class="chip${w==4||w==8?" dl":""}" type="button" data-w="${w}" aria-pressed="${w===cw}">S${w}</button>`).join("");
- const list=S.filter(o=>o.w===cw);const n=list.filter(o=>st.done[o.id]).length;
- document.getElementById("wkInfo").textContent=`Semaine ${cw} · ${fmt(list[0].d)} → ${fmt(list[list.length-1].d)} · ${n}/${list.length} séances faites`;
- document.getElementById("wkBar").style.width=(100*n/list.length)+"%";
- document.getElementById("days").innerHTML=list.map(o=>{const d=pd(o.d);return `<div class="day${st.done[o.id]?" ok":""}${o.d===today?" now":""}"><div class="dt">${JOURS[d.getDay()]}<b>${d.getDate()}</b>${MOIS[d.getMonth()]}</div><div><span class="tag k-${o.k}">${LBL[o.k]}</span> <span class="meta">${esc(o.s)}–${esc(o.e)}</span><h3>${esc(o.t)}</h3><details><summary>Détail</summary><ul>${o.x.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul></details></div><input type="checkbox" aria-label="Fait : ${esc(o.t)}" data-id="${o.id}" ${st.done[o.id]?"checked":""}></div>`}).join("")};
-wks.addEventListener("click",e=>{const b=e.target.closest("button[data-w]");if(!b)return;cw=+b.dataset.w;drawWeeks()});
-document.addEventListener("change",e=>{const c=e.target;if(c.dataset&&c.dataset.id){st.done[c.dataset.id]=c.checked;syncDay(c.dataset.id,c.checked);save();drawHero();drawWeeks();drawCal()}});
-
-// goals
-const gEl=document.getElementById("goals");
-gEl.innerHTML=GOALS.map(q=>`<div class="tq"><h3>${q.q}</h3>${q.g.map(([k,t,o])=>`<div class="goal"><div><b>${t}</b><small>${o}</small></div><input id="${k}" type="text" placeholder="Résultat" aria-label="${t}"></div>`).join("")}</div>`).join("");
-GOALS.forEach(q=>q.g.forEach(([k])=>{const i=document.getElementById(k);i.value=st.res[k]||"";i.addEventListener("input",()=>{st.res[k]=i.value;save()})}));
-
-// weight
-const drawW=()=>{const w=st.w.slice(-10).reverse();document.getElementById("wBig").textContent=w.length?String(w[0].v).replace(".",",")+" kg":"—";
- document.getElementById("wList").innerHTML=w.map(x=>`<span>${esc(fmt(x.d))} · ${esc(String(x.v).replace(".",","))}</span>`).join("")};
-document.getElementById("wAdd").addEventListener("click",()=>{const i=document.getElementById("wIn");const v=parseFloat(String(i.value).replace(",","."));if(!(v>30&&v<200))return;st.w=st.w.filter(x=>x.d!==today);st.w.push({d:today,v});save();i.value="";drawW()});
-
-
-// ---------- calendrier ----------
-st.cal=st.cal||{};
-const DEF=[{id:"boxe",n:"Boxe",c:"#d7263d",k:"fill"},{id:"run",n:"Course",c:"#1f6feb",k:"fill"},{id:"force",n:"Muscu",c:"#f08c00",k:"fill"},{id:"stretch",n:"Étirements",c:"#1a9e5c",k:"mark"}];
-st.acts=st.acts||DEF.slice();
-const actOf=o=>o.k==="test"?(pd(o.d).getDay()===3?"force":"run"):o.k;
+S.forEach(o=>{o.id=o.d+"_"+o.k+"_"+o.s;o.a=o.k==="test"?(pd(o.d).getDay()===3?"force":"run"):o.k});
 const planned=new Set(S.map(o=>o.d));
 const byId=id=>st.acts.find(a=>a.id===id);
-function syncDay(sid,on){const o=S.find(x=>x.id===sid);if(!o)return;const a=actOf(o);const d=st.cal[o.d]||{a:[],x:false,n:""};
- if(on){if(!d.a.includes(a))d.a.push(a);d.x=false}else d.a=d.a.filter(v=>v!==a);st.cal[o.d]=d}
-const MOISL=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Décembre"];
+
+// thème
+const applyTheme=()=>{const c=st.theme||THEMES[0];document.documentElement.style.setProperty("--acc",c);const m=document.querySelector('meta[name=theme-color]');if(m)m.content=c};
+applyTheme();
+
+// sons
+let ac=null;
+function beep(kind){if(!st.snd)return;try{ac=ac||new (window.AudioContext||window.webkitAudioContext)();if(ac.state==="suspended")ac.resume();
+ const notes={on:[660,990],off:[440,330],tap:[880],miss:[220,180]}[kind]||[700];let t=ac.currentTime;
+ notes.forEach(f=>{const o=ac.createOscillator(),g=ac.createGain();o.type="sine";o.frequency.value=f;g.gain.setValueAtTime(0.0001,t);g.gain.exponentialRampToValueAtTime(0.18,t+0.01);g.gain.exponentialRampToValueAtTime(0.0001,t+0.12);o.connect(g).connect(ac.destination);o.start(t);o.stop(t+0.13);t+=0.08})}catch(e){}}
+
+// onglets
+const tabs=$("tabs"),navB=[...document.querySelectorAll("#nav button")];
+const go=i=>{tabs.scrollTo({left:i*tabs.clientWidth})};
+navB.forEach(b=>b.addEventListener("click",()=>go(+b.dataset.t)));
+const markTab=()=>{const i=Math.round(tabs.scrollLeft/Math.max(1,tabs.clientWidth));navB.forEach((b,j)=>b.setAttribute("aria-current",j===i))};
+tabs.addEventListener("scroll",markTab,{passive:true});markTab();
+
+// jour
+function syncDay(sid,on){const o=S.find(x=>x.id===sid);if(!o)return;const d=st.cal[o.d]||{a:[],x:false,n:""};
+ if(on){if(!d.a.includes(o.a))d.a.push(o.a);d.x=false}else d.a=d.a.filter(v=>v!==o.a);st.cal[o.d]=d}
+const card=o=>`<div class="card"><div class="ico">${ICO[o.k]}</div><span class="tag" style="background:${esc((byId(o.a)||{}).c||"#141414")}">${LBL[o.k]}</span><div class="time">${esc(o.s)} – ${esc(o.e)}</div><h3>${esc(o.t)}</h3><ul>${o.x.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul><label class="done"><input type="checkbox" data-id="${o.id}" ${st.done[o.id]?"checked":""}> Séance faite</label></div>`;
+function drawDay(){
+ $("bigDate").textContent=JL[now.getDay()]+" "+now.getDate()+" "+MOISL[now.getMonth()].toLowerCase();
+ const t=S.filter(o=>o.d===today),up=S.filter(o=>o.d>today);let h="",lbl="";
+ if(t.length){const w=t[0].w;lbl="Semaine "+w+(w==4||w==8?" · allégée":"")+" du trimestre 1";h=t.map(card).join("")}
+ else if(up.length){const n=up[0];lbl=today<S[0].d?"Le plan démarre lundi 4 janvier":"Repos aujourd'hui";h=`<div class="rest">Prochaine séance : ${esc(fmt(n.d))}</div>`+card(n)}
+ else{lbl="Trimestre 1 terminé";h='<div class="rest">Le programme du T2 arrive.</div>'}
+ $("wkLbl").textContent=lbl;$("today").innerHTML=h}
+
+// semaine
+let cw=Math.max(1,Math.min(12,(S.find(o=>o.d>=today)||S[S.length-1]).w));
+function drawWeek(){const list=S.filter(o=>o.w===cw),n=list.filter(o=>st.done[o.id]).length;
+ $("wTitle").textContent="Semaine "+cw+(cw==4||cw==8?" · allégée":"");
+ $("wkInfo").textContent=`${fmt(list[0].d)} → ${fmt(list[list.length-1].d)} · ${n}/${list.length} faites`;
+ $("wkBar").style.width=(100*n/list.length)+"%";
+ $("days").innerHTML=list.map(o=>{const d=pd(o.d);return `<div class="day${st.done[o.id]?" ok":""}${o.d===today?" now":""}"><div class="dt">${JOURS[d.getDay()]}<b>${d.getDate()}</b>${MOIS[d.getMonth()]}</div><div><span class="tag" style="background:${esc((byId(o.a)||{}).c||"#141414")}">${LBL[o.k]}</span> <span class="meta">${esc(o.s)}–${esc(o.e)}</span><h3>${esc(o.t)}</h3><details><summary>Détail</summary><ul>${o.x.map(x=>"<li>"+esc(x)+"</li>").join("")}</ul></details></div><input type="checkbox" aria-label="Fait : ${esc(o.t)}" data-id="${o.id}" ${st.done[o.id]?"checked":""}></div>`}).join("")}
+$("wPrev").addEventListener("click",()=>{if(cw>1){cw--;drawWeek()}});
+$("wNext").addEventListener("click",()=>{if(cw<12){cw++;drawWeek()}});
+document.addEventListener("change",e=>{const c=e.target;if(c.dataset&&c.dataset.id){st.done[c.dataset.id]=c.checked;syncDay(c.dataset.id,c.checked);save();beep(c.checked?"on":"off");drawAll()}});
+
+// mois
 let cm=now.getFullYear()===2027?now.getMonth():0;
 const fills=d=>(d?d.a:[]).map(byId).filter(a=>a&&a.k==="fill");
 const marks=d=>(d?d.a:[]).map(byId).filter(a=>a&&a.k==="mark");
-const bgOf=fs=>fs.length===0?"":fs.length===1?fs[0].c:"linear-gradient(135deg,"+fs.map((a,i)=>`${a.c} ${100*i/fs.length}% ${100*(i+1)/fs.length}%`).join(",")+")";
+const bgOf=fs=>fs.length===1?fs[0].c:"linear-gradient(135deg,"+fs.map((a,i)=>`${a.c} ${100*i/fs.length}% ${100*(i+1)/fs.length}%`).join(",")+")";
 const dkey=(m,day)=>iso(new Date(2027,m,day));
-function drawCal(){
- document.getElementById("mchips").innerHTML=MOISL.map((m,i)=>`<button class="chip" type="button" data-m="${i}" aria-pressed="${i===cm}">${m.slice(0,4)}</button>`).join("");
- const first=new Date(2027,cm,1),off=(first.getDay()+6)%7,n=new Date(2027,cm+1,0).getDate();
- let h=["L","M","M","J","V","S","D"].map(x=>`<div class="wd">${x}</div>`).join("")+"<div></div>".repeat(off);
- for(let day=1;day<=n;day++){const k=dkey(cm,day),d=st.cal[k],fs=fills(d),ms=marks(d);
-  h+=`<button type="button" class="dc${fs.length?" f":""}${planned.has(k)?" pl":""}${k===today?" td":""}" data-d="${k}" aria-label="${fmt(k)}" style="${fs.length?"background:"+bgOf(fs):""}">${day}${ms.length?`<span class="mk">${ms.map(a=>`<i style="background:${esc(a.c)}"></i>`).join("")}</span>`:""}${d&&d.n?'<span class="nt">•</span>':""}${d&&d.x?'<span class="x">✕</span>':""}</button>`}
- document.getElementById("mgrid").innerHTML=h;
- document.getElementById("legend").innerHTML=st.acts.map(a=>`<span><i class="${a.k==="mark"?"m":""}" style="background:${esc(a.c)}"></i>${esc(a.n)}</span>`).join("")+`<span><i style="background:none;border:1px solid var(--line);text-align:center;line-height:12px;font-size:12px">✕</i>Raté</span>`;
- const cnt={};let miss=0;Object.entries(st.cal).forEach(([k,d])=>{if(!k.startsWith("2027-"))return;d.a.forEach(a=>cnt[a]=(cnt[a]||0)+1);if(d.x)miss++});
- document.getElementById("stats").innerHTML="En 2027 : "+st.acts.filter(a=>cnt[a.id]).map(a=>`<span><b>${cnt[a.id]}</b> ${esc(a.n.toLowerCase())}</span>`).join("")+(miss?`<span><b>${miss}</b> raté${miss>1?"s":""}</span>`:"")+(Object.keys(cnt).length||miss?"":"<span>rien encore</span>");
- document.getElementById("yr").innerHTML=MOISL.map((m,i)=>{const o=(new Date(2027,i,1).getDay()+6)%7,nn=new Date(2027,i+1,0).getDate();let c="<b style='visibility:hidden'></b>".repeat(o);
-  for(let day=1;day<=nn;day++){const d=st.cal[dkey(i,day)],fs=fills(d);c+=`<b style="${fs.length?"background:"+bgOf(fs):d&&d.x?"background:var(--ink);opacity:.35":d&&d.a.length?"background:"+esc(marks(d)[0]?.c||"#999"):""}"></b>`}
-  return `<button class="ym" type="button" data-m="${i}">${m}<div>${c}</div></button>`}).join("");
- bkInfo()}
-document.getElementById("mchips").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){cm=+b.dataset.m;drawCal()}});
-document.getElementById("yr").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(b){cm=+b.dataset.m;drawCal();document.getElementById("mgrid").scrollIntoView({block:"center"})}});
-// éditeur
-const dlg=document.getElementById("dlg");let ed=null;
+function drawMonth(){$("mTitle").textContent=MOISL[cm]+" 2027";
+ const off=(new Date(2027,cm,1).getDay()+6)%7,n=new Date(2027,cm+1,0).getDate();
+ let h=["L","M","M","J","V","S","D"].map(x=>`<div class="wd">${x}</div>`).join("")+"<div></div>".repeat(off),act=0,miss=0;
+ for(let day=1;day<=n;day++){const k=dkey(cm,day),d=st.cal[k],fs=fills(d),ms=marks(d);if(d&&d.a.length)act++;if(d&&d.x)miss++;
+  h+=`<button type="button" class="dc${fs.length?" f":""}${planned.has(k)?" pl":""}${k===today?" td":""}" data-d="${k}" aria-label="${fmt(k)}" style="${fs.length?"background:"+esc(bgOf(fs)):""}">${day}${ms.length?`<span class="mk">${ms.map(a=>`<i style="background:${esc(a.c)}"></i>`).join("")}</span>`:""}${d&&d.n?'<span class="nt">•</span>':""}${d&&d.x?'<span class="x">✕</span>':""}</button>`}
+ $("mgrid").innerHTML=h;
+ $("legend").innerHTML=st.acts.map(a=>`<span><i class="${a.k==="mark"?"m":""}" style="background:${esc(a.c)}"></i>${esc(a.n)}</span>`).join("")+`<span><i style="border:1px solid var(--line);font-size:11px;line-height:12px;text-align:center">✕</i>Raté</span>`;
+ $("mSum").textContent=`${act} jour${act>1?"s":""} actif${act>1?"s":""}`+(miss?` · ${miss} raté${miss>1?"s":""}`:"")+" ce mois-ci · contour gris = séance prévue"}
+$("mPrev").addEventListener("click",()=>{if(cm>0){cm--;drawMonth()}});
+$("mNext").addEventListener("click",()=>{if(cm<11){cm++;drawMonth()}});
+
+// éditeur de jour
+const dlg=$("dlg");let ed=null;
 const cur=()=>st.cal[ed]||(st.cal[ed]={a:[],x:false,n:""});
-function drawEd(){const d=cur();document.getElementById("dT").textContent=fmt(ed);
- document.getElementById("dActs").innerHTML=st.acts.map(a=>`<button type="button" class="ac" data-a="${esc(a.id)}" aria-pressed="${d.a.includes(a.id)}"><i class="${a.k==="mark"?"m":""}" style="background:${esc(a.c)}"></i>${esc(a.n)}</button>`).join("")+`<button type="button" class="ac miss" data-a="__x" aria-pressed="${!!d.x}">✕ Raté</button>`;
- document.getElementById("dNote").value=d.n||""}
-document.getElementById("mgrid").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;ed=b.dataset.d;drawEd();try{dlg.showModal()}catch(_){dlg.setAttribute("open","")}});
-document.getElementById("dActs").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const d=cur(),a=b.dataset.a;
- if(a==="__x"){d.x=!d.x;if(d.x)d.a=[]}else{d.a=d.a.includes(a)?d.a.filter(v=>v!==a):d.a.concat(a);if(d.a.length)d.x=false}
- save();drawEd();drawCal()});
-document.getElementById("dNote").addEventListener("input",e=>{cur().n=e.target.value;save()});
-document.getElementById("nAdd").addEventListener("click",()=>{const n=document.getElementById("nN").value.trim();if(!n)return;
- const id="u"+Date.now().toString(36);st.acts.push({id,n,c:document.getElementById("nC").value,k:document.getElementById("nK").value});cur().a.push(id);cur().x=false;document.getElementById("nN").value="";save();drawEd();drawCal()});
-const close=()=>{const d=st.cal[ed];if(d&&!d.a.length&&!d.x&&!d.n)delete st.cal[ed];save();drawCal();try{dlg.close()}catch(_){dlg.removeAttribute("open")}};
-document.getElementById("dOk").addEventListener("click",close);
-document.getElementById("dClr").addEventListener("click",()=>{st.cal[ed]={a:[],x:false,n:""};close()});
-dlg.addEventListener("click",e=>{if(e.target===dlg)close()});
-// sauvegarde
-function bkInfo(){const m=document.getElementById("bkMsg");const has=Object.keys(st.cal).length||Object.keys(st.done).length||st.w.length;
+const open=d=>{try{d.showModal()}catch(_){d.setAttribute("open","")}},shut=d=>{try{d.close()}catch(_){d.removeAttribute("open")}};
+function drawEd(){const d=cur();$("dT").textContent=fmt(ed);
+ $("dActs").innerHTML=st.acts.map(a=>`<button type="button" class="ac" data-a="${esc(a.id)}" aria-pressed="${d.a.includes(a.id)}"><i class="${a.k==="mark"?"m":""}" style="background:${esc(a.c)}"></i>${esc(a.n)}</button>`).join("")+`<button type="button" class="ac miss" data-a="__x" aria-pressed="${!!d.x}">✕ Raté</button>`;
+ $("dNote").value=d.n||""}
+$("mgrid").addEventListener("click",e=>{const b=e.target.closest("[data-d]");if(!b)return;ed=b.dataset.d;drawEd();open(dlg)});
+$("dActs").addEventListener("click",e=>{const b=e.target.closest("[data-a]");if(!b)return;const d=cur(),a=b.dataset.a;
+ if(a==="__x"){d.x=!d.x;if(d.x)d.a=[];beep(d.x?"miss":"off")}else{const on=!d.a.includes(a);d.a=on?d.a.concat(a):d.a.filter(v=>v!==a);if(d.a.length)d.x=false;beep(on?"tap":"off")}
+ save();drawEd();drawAll()});
+$("dNote").addEventListener("input",e=>{cur().n=e.target.value;save()});
+$("nAdd").addEventListener("click",()=>{const n=$("nN").value.trim();if(!n)return;const id="u"+Date.now().toString(36);
+ st.acts.push({id,n,c:$("nC").value,k:$("nK").value});cur().a.push(id);cur().x=false;$("nN").value="";save();beep("tap");drawEd();drawAll()});
+const closeEd=()=>{const d=st.cal[ed];if(d&&!d.a.length&&!d.x&&!d.n)delete st.cal[ed];save();drawAll();shut(dlg)};
+$("dOk").addEventListener("click",closeEd);
+$("dClr").addEventListener("click",()=>{st.cal[ed]={a:[],x:false,n:""};closeEd()});
+dlg.addEventListener("click",e=>{if(e.target===dlg)closeEd()});
+
+// année + stats
+function drawYear(){
+ $("yr").innerHTML=MOISL.map((m,i)=>{const o=(new Date(2027,i,1).getDay()+6)%7,nn=new Date(2027,i+1,0).getDate();let c="<b style='visibility:hidden'></b>".repeat(o);
+  for(let day=1;day<=nn;day++){const d=st.cal[dkey(i,day)],fs=fills(d);c+=`<b style="${fs.length?"background:"+esc(bgOf(fs)):d&&d.x?"background:var(--ink);opacity:.35":d&&d.a.length?"background:"+esc((marks(d)[0]||{}).c||"#999"):""}"></b>`}
+  return `<button class="ym" type="button" data-m="${i}">${m.slice(0,4)}<div>${c}</div></button>`}).join("");
+ const E=Object.entries(st.cal).filter(([k])=>k.startsWith("2027-"));
+ const cnt={};let act=0,miss=0;const mon=Array(12).fill(0);
+ E.forEach(([k,d])=>{d.a.forEach(a=>cnt[a]=(cnt[a]||0)+1);if(d.a.length){act++;mon[pd(k).getMonth()]++}if(d.x)miss++});
+ const due=S.filter(o=>o.d<=today),dn=due.filter(o=>st.done[o.id]).length,rate=due.length?Math.round(100*dn/due.length):0;
+ const wks=[];const start=new Date(2027,0,4);
+ for(let w=0;w<52;w++){let b=0;for(let j=0;j<7;j++){const k=iso(new Date(2027,0,4+w*7+j));const d=st.cal[k];if(d&&d.a.includes("boxe"))b++}
+  const end=iso(new Date(2027,0,4+w*7+6));wks.push({b,past:end<=today||b>=3})}
+ const full=wks.filter(x=>x.b>=3).length,pastW=wks.filter(x=>x.past).length;
+ let streak=0;for(let w=wks.length-1;w>=0;w--){if(!wks[w].past)continue;if(wks[w].b>=3)streak++;else break}
+ $("kpis").innerHTML=[[`${dn}/${due.length}`,"séances du plan faites"+(due.length?` · ${rate} %`:"")],[act,"jours actifs en 2027"],[`${full}/${pastW||0}`,"semaines à 3 boxes"],[streak,"semaines à 3 boxes d'affilée"]].map(([v,l])=>`<div class="kpi"><b>${esc(v)}</b><span>${l}</span></div>`).join("");
+ $("wkBoxe").innerHTML=wks.map((x,i)=>`<i class="${x.b>=3?"y":x.b>0?"h":""}" title="Semaine ${i+1} : ${x.b} boxe"></i>`).join("");
+ const mx=Math.max(1,...st.acts.map(a=>cnt[a.id]||0));
+ $("byAct").innerHTML=st.acts.map(a=>`<div class="hb"><span>${esc(a.n)}</span><div class="t"><i style="width:${100*(cnt[a.id]||0)/mx}%;background:${esc(a.c)}"></i></div><em>${cnt[a.id]||0}</em></div>`).join("")+(miss?`<div class="hb"><span>Ratés</span><div class="t"><i style="width:${100*miss/Math.max(mx,miss)}%;background:var(--ink);opacity:.4"></i></div><em>${miss}</em></div>`:"");
+ const mm=Math.max(1,...mon);
+ $("byMonth").innerHTML=mon.map((v,i)=>`<div title="${MOISL[i]} : ${v} jours"><i style="height:${100*v/mm}%"></i></div>`).join("")}
+$("yr").addEventListener("click",e=>{const b=e.target.closest("[data-m]");if(!b)return;cm=+b.dataset.m;drawMonth();go(1)});
+
+// plan
+$("qs").innerHTML=GOALS.map(q=>`<details class="q"><summary><b>${q.q} · ${q.n}</b><span>${q.d}</span></summary><p>${q.p}</p>${q.g.map(([k,t,o])=>`<div class="goal"><div><b>${t}</b><small>Objectif : ${o}</small></div><input id="${k}" type="text" placeholder="Résultat" aria-label="${t}"></div>`).join("")}</details>`).join("");
+GOALS.forEach(q=>q.g.forEach(([k])=>{const i=$(k);i.value=st.res[k]||"";i.addEventListener("input",()=>{st.res[k]=i.value;save()})}));
+const qi=today<"2027-03-29"?0:today<"2027-06-21"?1:today<"2027-09-27"?2:3;document.querySelectorAll("#qs details")[qi].open=true;
+
+// réglages
+const setD=$("set");
+const drawSet=()=>{$("sw").innerHTML=THEMES.map(c=>`<button type="button" data-c="${c}" style="background:${c}" aria-label="Couleur ${c}" aria-pressed="${(st.theme||THEMES[0])===c}"></button>`).join("")+`<input type="color" id="thC" value="${esc(st.theme||THEMES[0])}" aria-label="Autre couleur">`;$("snd").checked=!!st.snd;bkInfo()};
+$("thBtn").addEventListener("click",()=>{drawSet();open(setD)});
+$("sw").addEventListener("click",e=>{const b=e.target.closest("[data-c]");if(!b)return;st.theme=b.dataset.c;save();applyTheme();drawSet();beep("tap")});
+$("sw").addEventListener("input",e=>{if(e.target.id==="thC"){st.theme=e.target.value;save();applyTheme()}});
+$("snd").addEventListener("change",e=>{e.stopPropagation();st.snd=e.target.checked;save();beep("on")});
+$("setOk").addEventListener("click",()=>shut(setD));
+setD.addEventListener("click",e=>{if(e.target===setD)shut(setD)});
+function bkInfo(){const m=$("bkMsg");const has=Object.keys(st.cal).length||Object.keys(st.done).length;
  if(!st.lastBk){m.textContent=has?"Jamais sauvegardé":"";m.className=has?"warn":"";return}
  const days=Math.round((pd(today)-pd(st.lastBk))/864e5);m.textContent="Dernière sauvegarde : "+fmt(st.lastBk);m.className=days>30?"warn":""}
-document.getElementById("bkBtn").addEventListener("click",async()=>{
- const name=`entrainement-sauvegarde-${today}.json`,txt=JSON.stringify(st);
- const f=new File([txt],name,{type:"application/json"});
- try{if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],title:name})}else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;document.body.appendChild(a);a.click();a.remove()}
+$("bkBtn").addEventListener("click",async()=>{const name=`entrainement-sauvegarde-${today}.json`;const f=new File([JSON.stringify(st)],name,{type:"application/json"});
+ try{if(navigator.canShare&&navigator.canShare({files:[f]}))await navigator.share({files:[f],title:name});else{const a=document.createElement("a");a.href=URL.createObjectURL(f);a.download=name;document.body.appendChild(a);a.click();a.remove()}
   st.lastBk=today;save();bkInfo()}catch(e){}});
-document.getElementById("rsIn").addEventListener("change",e=>{const file=e.target.files[0];if(!file)return;const r=new FileReader();
- r.onload=()=>{const m=document.getElementById("bkMsg");try{const d=JSON.parse(r.result);if(!d||typeof d!=="object"||!d.done)throw 0;
-  Object.assign(st.done,d.done||{});Object.assign(st.res,d.res||{});
-  Object.entries(d.cal||{}).forEach(([k,v])=>{st.cal[k]=v});
-  (d.acts||[]).forEach(a=>{if(!byId(a.id))st.acts.push(a)});
-  const ws=new Map(st.w.map(x=>[x.d,x]));(d.w||[]).forEach(x=>ws.set(x.d,x));st.w=[...ws.values()].sort((a,b)=>a.d<b.d?-1:1);
-  if(d.lastBk)st.lastBk=d.lastBk;save();drawHero();drawWeeks();drawW();drawCal();m.textContent="Données restaurées";m.className=""}catch(_){m.textContent="Fichier non reconnu";m.className="warn"}};
+$("rsIn").addEventListener("change",e=>{e.stopPropagation();const file=e.target.files[0];if(!file)return;const r=new FileReader();
+ r.onload=()=>{const m=$("bkMsg");try{const d=JSON.parse(r.result);if(!d||typeof d!=="object"||!d.done)throw 0;
+  Object.assign(st.done,d.done||{});Object.assign(st.res,d.res||{});Object.entries(d.cal||{}).forEach(([k,v])=>{st.cal[k]=v});
+  (d.acts||[]).forEach(a=>{if(!byId(a.id))st.acts.push(a)});if(d.theme)st.theme=d.theme;if(d.lastBk)st.lastBk=d.lastBk;
+  save();applyTheme();drawAll();m.textContent="Données restaurées";m.className=""}catch(_){m.textContent="Fichier non reconnu";m.className="warn"}};
  r.readAsText(file);e.target.value=""});
 
+function drawAll(){drawDay();drawWeek();drawMonth();drawYear()}
 addEventListener("claude:export",e=>e.detail.setRows("#days",S.map(o=>({Semaine:"S"+o.w,Date:fmt(o.d),Heure:o.s+"–"+o.e,Type:LBL[o.k],Séance:o.t,Détail:o.x.join(" / "),Fait:st.done[o.id]?"oui":""}))));
-drawHero();drawWeeks();drawW();drawCal();
+drawAll();
 }
 </script>
 <script>if('serviceWorker' in navigator)addEventListener('load',()=>navigator.serviceWorker.register('sw.js').catch(()=>{}))</script>

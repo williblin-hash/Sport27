@@ -28,8 +28,7 @@ DTSTART;TZID=Europe/Paris:20270104T193000
 DTEND;TZID=Europe/Paris:20270104T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 1\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -137,8 +136,7 @@ DTSTART;TZID=Europe/Paris:20270111T193000
 DTEND;TZID=Europe/Paris:20270111T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 2\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -245,8 +243,7 @@ DTSTART;TZID=Europe/Paris:20270118T193000
 DTEND;TZID=Europe/Paris:20270118T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 3\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -354,8 +351,7 @@ DTEND;TZID=Europe/Paris:20270125T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 4 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.\n• Le matin : pesée à jeun\, note-la dans la p
- age.
+ ger\, tu gardes du jus.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -450,8 +446,7 @@ DTSTART;TZID=Europe/Paris:20270201T193000
 DTEND;TZID=Europe/Paris:20270201T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 5\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -557,8 +552,7 @@ DTSTART;TZID=Europe/Paris:20270208T193000
 DTEND;TZID=Europe/Paris:20270208T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 6\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -665,8 +659,7 @@ DTSTART;TZID=Europe/Paris:20270215T193000
 DTEND;TZID=Europe/Paris:20270215T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 7\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -775,8 +768,7 @@ DTEND;TZID=Europe/Paris:20270222T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 8 (allégée)\n\n• Cours complet (cardio\, tech
  nique\, sparring). Bois pendant le cours. Semaine allégée : sparring lé
- ger\, tu gardes du jus.\n• Le matin : pesée à jeun\, note-la dans la p
- age.
+ ger\, tu gardes du jus.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -870,8 +862,7 @@ DTSTART;TZID=Europe/Paris:20270301T193000
 DTEND;TZID=Europe/Paris:20270301T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 9\n\n• Cours complet (cardio\, technique\, spar
- ring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la dan
- s la page.
+ ring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -979,8 +970,7 @@ DTSTART;TZID=Europe/Paris:20270308T193000
 DTEND;TZID=Europe/Paris:20270308T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 10\n\n• Cours complet (cardio\, technique\, spa
- rring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la da
- ns la page.
+ rring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -1088,8 +1078,7 @@ DTSTART;TZID=Europe/Paris:20270315T193000
 DTEND;TZID=Europe/Paris:20270315T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 11\n\n• Cours complet (cardio\, technique\, spa
- rring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la da
- ns la page.
+ rring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
@@ -1196,8 +1185,7 @@ DTSTART;TZID=Europe/Paris:20270322T193000
 DTEND;TZID=Europe/Paris:20270322T210000
 SUMMARY:🥊 Boxe
 DESCRIPTION:T1 · Semaine 12\n\n• Cours complet (cardio\, technique\, spa
- rring). Bois pendant le cours.\n• Le matin : pesée à jeun\, note-la da
- ns la page.
+ rring). Bois pendant le cours.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT60M
